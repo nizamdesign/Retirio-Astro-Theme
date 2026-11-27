@@ -46,3 +46,8 @@ export async function firstEntryUrl(collection: 'services' | 'projects' | 'blog'
   const [first] = await getBlogPosts();
   return first ? blogUrl(first.slug) : '/blog';
 }
+
+/** Clean pathname of the current page ("/about-us"), also when built with build.format "file". */
+export function cleanPath(url: URL): string {
+  return url.pathname.replace(/(\/index)?\.html$/, '').replace(/\/+$/, '') || '/';
+}

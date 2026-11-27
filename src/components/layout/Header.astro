@@ -1,11 +1,11 @@
 ---
 import config from '../../config/config.json';
 import menu from '../../config/menu.json';
-import { firstEntryUrl } from '../../lib/content';
+import { cleanPath, firstEntryUrl } from '../../lib/content';
 
 type MenuLink = { name: string; url?: string; collection?: string };
 
-const path = Astro.url.pathname.replace(/\/+$/, '') || '/';
+const path = cleanPath(Astro.url);
 const isCurrent = (url: string) => url === path;
 const current = (url: string) => (isCurrent(url) ? { 'aria-current': 'page' } : {});
 const cls = (base: string, url: string) => (isCurrent(url) ? `${base} w--current` : base);

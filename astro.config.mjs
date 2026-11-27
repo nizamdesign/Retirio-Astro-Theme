@@ -23,6 +23,8 @@ export default defineConfig({
     sitemap({
       // Demo/utility pages are not content.
       filter: (page) => !/\/(401|404|utility\/)/.test(page),
+      // Pages are served without the .html extension (see vercel.json cleanUrls).
+      serialize: (item) => ({ ...item, url: item.url.replace(/\.html$/, '') }),
     }),
   ],
   vite: {

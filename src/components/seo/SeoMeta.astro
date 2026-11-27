@@ -1,5 +1,6 @@
 ---
 import config from '../../config/config.json';
+import { cleanPath } from '../../lib/content';
 
 export interface Props {
   title?: string;
@@ -15,7 +16,7 @@ const { seo } = config;
 const pageTitle = title ? `${title}${seo.title_suffix}` : seo.default_title;
 const pageDescription = description || seo.default_description;
 const site = Astro.site ?? new URL(config.site.base_url);
-const canonical = new URL(Astro.url.pathname, site).href;
+const canonical = new URL(cleanPath(Astro.url), site).href;
 const ogImage = new URL(image || seo.og_image, site).href;
 ---
 
