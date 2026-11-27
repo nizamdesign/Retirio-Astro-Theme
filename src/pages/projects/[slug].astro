@@ -1,0 +1,18 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProjectDetailsSection from '../../components/sections/project-detail/ProjectDetailsSection.astro';
+import { getProjects, type Project } from '../../lib/content';
+import { mediaUrl } from '../../lib/strapi';
+
+export async function getStaticPaths() {
+  const projects = await getProjects();
+  return projects.map((project) => ({ params: { slug: project.slug }, props: { project } }));
+}
+
+const { project } = Astro.props as { project: Project };
+const description = [project.projectType, project.location, project.yearCompleted].filter(Boolean).join(' · ');
+---
+
+<BaseLayout wfPage="685635be1565b692a61f7ff7" title={project.name} description={description || undefined} image={mediaUrl(project.image?.url)}>
+  <ProjectDetailsSection project={project} />
+</BaseLayout>

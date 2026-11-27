@@ -1,0 +1,2234 @@
+{
+  "services": [
+    {
+      "id": 9,
+      "documentId": "y6d8d7fazorr7t1mfvgybmiy",
+      "name": "Residential Desig",
+      "slug": "residential-design",
+      "summary": "Transform your home with bespoke interiors that reflect your style and enhance comfort.",
+      "orderLabel": "01/",
+      "order": 1,
+      "createdAt": "2026-11-27T18:18:14.200Z",
+      "updatedAt": "2026-11-27T18:18:42.176Z",
+      "publishedAt": "2026-11-27T18:18:42.187Z",
+      "image": {
+        "id": 1,
+        "documentId": "b0rhoti22ivtkn1iwilin9nw",
+        "name": "service_image_one.webp",
+        "alternativeText": "Residential Desig",
+        "caption": null,
+        "focalPoint": null,
+        "width": 1248,
+        "height": 1562,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_service_image_one.webp",
+            "hash": "thumbnail_service_image_one_2c395d4ad3",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 125,
+            "height": 156,
+            "size": 5.14,
+            "sizeInBytes": 5136,
+            "url": "/cms/thumbnail_service_image_one_2c395d4ad3.webp"
+          },
+          "large": {
+            "name": "large_service_image_one.webp",
+            "hash": "large_service_image_one_2c395d4ad3",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 799,
+            "height": 1000,
+            "size": 58.56,
+            "sizeInBytes": 58556,
+            "url": "/cms/large_service_image_one_2c395d4ad3.webp"
+          },
+          "small": {
+            "name": "small_service_image_one.webp",
+            "hash": "small_service_image_one_2c395d4ad3",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 399,
+            "height": 500,
+            "size": 24.69,
+            "sizeInBytes": 24692,
+            "url": "/cms/small_service_image_one_2c395d4ad3.webp"
+          },
+          "medium": {
+            "name": "medium_service_image_one.webp",
+            "hash": "medium_service_image_one_2c395d4ad3",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 599,
+            "height": 750,
+            "size": 41,
+            "sizeInBytes": 41000,
+            "url": "/cms/medium_service_image_one_2c395d4ad3.webp"
+          }
+        },
+        "hash": "service_image_one_2c395d4ad3",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 99.8,
+        "url": "/cms/service_image_one_2c395d4ad3.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T18:18:14.156Z",
+        "updatedAt": "2026-11-27T18:18:42.146Z",
+        "publishedAt": "2026-11-27T18:18:14.156Z"
+      }
+    },
+    {
+      "id": 10,
+      "documentId": "oj9oghcbv4fosyiryv4aqehc",
+      "name": "Commercial Spaces",
+      "slug": "commercial-spaces",
+      "summary": "Elevate offices, retail, and hospitality spaces with functional and aesthetic designs.",
+      "orderLabel": "02/",
+      "order": 3,
+      "createdAt": "2026-11-27T18:18:14.285Z",
+      "updatedAt": "2026-11-27T18:18:42.509Z",
+      "publishedAt": "2026-11-27T18:18:42.516Z",
+      "image": {
+        "id": 2,
+        "documentId": "on749byga8iznc73wh57znfe",
+        "name": "service_image_three.webp",
+        "alternativeText": "Commercial Spaces",
+        "caption": null,
+        "focalPoint": null,
+        "width": 1248,
+        "height": 1562,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_service_image_three.webp",
+            "hash": "thumbnail_service_image_three_ee4fe53561",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 125,
+            "height": 156,
+            "size": 2.85,
+            "sizeInBytes": 2854,
+            "url": "/cms/thumbnail_service_image_three_ee4fe53561.webp"
+          },
+          "large": {
+            "name": "large_service_image_three.webp",
+            "hash": "large_service_image_three_ee4fe53561",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 799,
+            "height": 1000,
+            "size": 42.16,
+            "sizeInBytes": 42160,
+            "url": "/cms/large_service_image_three_ee4fe53561.webp"
+          },
+          "medium": {
+            "name": "medium_service_image_three.webp",
+            "hash": "medium_service_image_three_ee4fe53561",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 599,
+            "height": 750,
+            "size": 27.66,
+            "sizeInBytes": 27656,
+            "url": "/cms/medium_service_image_three_ee4fe53561.webp"
+          },
+          "small": {
+            "name": "small_service_image_three.webp",
+            "hash": "small_service_image_three_ee4fe53561",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 399,
+            "height": 500,
+            "size": 15.21,
+            "sizeInBytes": 15210,
+            "url": "/cms/small_service_image_three_ee4fe53561.webp"
+          }
+        },
+        "hash": "service_image_three_ee4fe53561",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 86.42,
+        "url": "/cms/service_image_three_ee4fe53561.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T18:18:42.489Z",
+        "updatedAt": "2026-11-27T18:18:42.496Z",
+        "publishedAt": "2026-11-27T18:18:42.489Z"
+      }
+    },
+    {
+      "id": 11,
+      "documentId": "z0v6z7q6x88tegbw0cklloyk",
+      "name": "Space Planning",
+      "slug": "space-planning",
+      "summary": "Optimize layouts for maximum efficiency, flow, and visual harmony",
+      "orderLabel": "03/",
+      "order": 4,
+      "createdAt": "2026-11-27T18:18:14.303Z",
+      "updatedAt": "2026-11-27T18:18:42.535Z",
+      "publishedAt": "2026-11-27T18:18:42.544Z",
+      "image": {
+        "id": 2,
+        "documentId": "on749byga8iznc73wh57znfe",
+        "name": "service_image_three.webp",
+        "alternativeText": "Commercial Spaces",
+        "caption": null,
+        "focalPoint": null,
+        "width": 1248,
+        "height": 1562,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_service_image_three.webp",
+            "hash": "thumbnail_service_image_three_ee4fe53561",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 125,
+            "height": 156,
+            "size": 2.85,
+            "sizeInBytes": 2854,
+            "url": "/cms/thumbnail_service_image_three_ee4fe53561.webp"
+          },
+          "large": {
+            "name": "large_service_image_three.webp",
+            "hash": "large_service_image_three_ee4fe53561",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 799,
+            "height": 1000,
+            "size": 42.16,
+            "sizeInBytes": 42160,
+            "url": "/cms/large_service_image_three_ee4fe53561.webp"
+          },
+          "medium": {
+            "name": "medium_service_image_three.webp",
+            "hash": "medium_service_image_three_ee4fe53561",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 599,
+            "height": 750,
+            "size": 27.66,
+            "sizeInBytes": 27656,
+            "url": "/cms/medium_service_image_three_ee4fe53561.webp"
+          },
+          "small": {
+            "name": "small_service_image_three.webp",
+            "hash": "small_service_image_three_ee4fe53561",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 399,
+            "height": 500,
+            "size": 15.21,
+            "sizeInBytes": 15210,
+            "url": "/cms/small_service_image_three_ee4fe53561.webp"
+          }
+        },
+        "hash": "service_image_three_ee4fe53561",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 86.42,
+        "url": "/cms/service_image_three_ee4fe53561.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T18:18:42.489Z",
+        "updatedAt": "2026-11-27T18:18:42.496Z",
+        "publishedAt": "2026-11-27T18:18:42.489Z"
+      }
+    },
+    {
+      "id": 12,
+      "documentId": "wye73gc8dx83rti3ta0yez4b",
+      "name": "Custom Styling",
+      "slug": "custom-styling",
+      "summary": "Curate furniture, decor, and finishes for a cohesive and refined look.",
+      "orderLabel": "04/",
+      "order": 5,
+      "createdAt": "2026-11-27T18:18:14.327Z",
+      "updatedAt": "2026-11-27T18:18:42.913Z",
+      "publishedAt": "2026-11-27T18:18:42.919Z",
+      "image": {
+        "id": 3,
+        "documentId": "y0unhixsmnaigfs0xu0el0fk",
+        "name": "service_image_four.webp",
+        "alternativeText": "Custom Styling",
+        "caption": null,
+        "focalPoint": null,
+        "width": 1248,
+        "height": 1562,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_service_image_four.webp",
+            "hash": "thumbnail_service_image_four_f286896731",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 125,
+            "height": 156,
+            "size": 5.56,
+            "sizeInBytes": 5564,
+            "url": "/cms/thumbnail_service_image_four_f286896731.webp"
+          },
+          "medium": {
+            "name": "medium_service_image_four.webp",
+            "hash": "medium_service_image_four_f286896731",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 599,
+            "height": 750,
+            "size": 60.49,
+            "sizeInBytes": 60492,
+            "url": "/cms/medium_service_image_four_f286896731.webp"
+          },
+          "small": {
+            "name": "small_service_image_four.webp",
+            "hash": "small_service_image_four_f286896731",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 399,
+            "height": 500,
+            "size": 32.96,
+            "sizeInBytes": 32956,
+            "url": "/cms/small_service_image_four_f286896731.webp"
+          },
+          "large": {
+            "name": "large_service_image_four.webp",
+            "hash": "large_service_image_four_f286896731",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 799,
+            "height": 1000,
+            "size": 92.02,
+            "sizeInBytes": 92016,
+            "url": "/cms/large_service_image_four_f286896731.webp"
+          }
+        },
+        "hash": "service_image_four_f286896731",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 242.86,
+        "url": "/cms/service_image_four_f286896731.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T18:18:42.898Z",
+        "updatedAt": "2026-11-27T18:18:42.903Z",
+        "publishedAt": "2026-11-27T18:18:42.898Z"
+      }
+    }
+  ],
+  "projects": [
+    {
+      "id": 11,
+      "documentId": "nm655jqdoy8st4hu7g3rk8hl",
+      "name": "Modern Minimalist Apartment",
+      "slug": "modern-minimalist-apartment",
+      "location": "New York, USA",
+      "yearCompleted": "2025",
+      "projectType": "Residential",
+      "order": 1,
+      "createdAt": "2026-11-27T18:18:14.401Z",
+      "updatedAt": "2026-11-27T18:18:43.390Z",
+      "publishedAt": "2026-11-27T18:18:43.397Z",
+      "image": {
+        "id": 4,
+        "documentId": "hhakwyixt2zi7a7t74m0lip3",
+        "name": "project_image_one.webp",
+        "alternativeText": "Modern Minimalist Apartment",
+        "caption": null,
+        "focalPoint": null,
+        "width": 1312,
+        "height": 641,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_project_image_one.webp",
+            "hash": "thumbnail_project_image_one_53ae5b6a23",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 245,
+            "height": 120,
+            "size": 7.16,
+            "sizeInBytes": 7164,
+            "url": "/cms/thumbnail_project_image_one_53ae5b6a23.webp"
+          },
+          "small": {
+            "name": "small_project_image_one.webp",
+            "hash": "small_project_image_one_53ae5b6a23",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 500,
+            "height": 244,
+            "size": 20.93,
+            "sizeInBytes": 20930,
+            "url": "/cms/small_project_image_one_53ae5b6a23.webp"
+          },
+          "medium": {
+            "name": "medium_project_image_one.webp",
+            "hash": "medium_project_image_one_53ae5b6a23",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 750,
+            "height": 366,
+            "size": 37.91,
+            "sizeInBytes": 37914,
+            "url": "/cms/medium_project_image_one_53ae5b6a23.webp"
+          },
+          "large": {
+            "name": "large_project_image_one.webp",
+            "hash": "large_project_image_one_53ae5b6a23",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 1000,
+            "height": 489,
+            "size": 55.9,
+            "sizeInBytes": 55900,
+            "url": "/cms/large_project_image_one_53ae5b6a23.webp"
+          }
+        },
+        "hash": "project_image_one_53ae5b6a23",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 98.11,
+        "url": "/cms/project_image_one_53ae5b6a23.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T18:18:43.101Z",
+        "updatedAt": "2026-11-27T18:18:43.107Z",
+        "publishedAt": "2026-11-27T18:18:43.101Z"
+      },
+      "cardImage": {
+        "id": 5,
+        "documentId": "nu0jjtkw1lmopmpkpjs0wfra",
+        "name": "project_gallery_image_one.webp",
+        "alternativeText": "Modern Minimalist Apartment",
+        "caption": null,
+        "focalPoint": null,
+        "width": 693,
+        "height": 736,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_project_gallery_image_one.webp",
+            "hash": "thumbnail_project_gallery_image_one_fda9f08a84",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 147,
+            "height": 156,
+            "size": 5.82,
+            "sizeInBytes": 5822,
+            "url": "/cms/thumbnail_project_gallery_image_one_fda9f08a84.webp"
+          },
+          "small": {
+            "name": "small_project_gallery_image_one.webp",
+            "hash": "small_project_gallery_image_one_fda9f08a84",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 471,
+            "height": 500,
+            "size": 31.07,
+            "sizeInBytes": 31072,
+            "url": "/cms/small_project_gallery_image_one_fda9f08a84.webp"
+          }
+        },
+        "hash": "project_gallery_image_one_fda9f08a84",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 59.33,
+        "url": "/cms/project_gallery_image_one_fda9f08a84.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T18:18:43.197Z",
+        "updatedAt": "2026-11-27T18:18:43.202Z",
+        "publishedAt": "2026-11-27T18:18:43.198Z"
+      },
+      "gallery": [
+        {
+          "id": 7,
+          "documentId": "u5cvc748e96k53c88208glgv",
+          "name": "project_details_image_one.webp",
+          "alternativeText": "Project gallery image 1",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_one.webp",
+              "hash": "thumbnail_project_details_image_one_190080e235",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 5.31,
+              "sizeInBytes": 5306,
+              "url": "/cms/thumbnail_project_details_image_one_190080e235.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_one.webp",
+              "hash": "small_project_details_image_one_190080e235",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 27.31,
+              "sizeInBytes": 27314,
+              "url": "/cms/small_project_details_image_one_190080e235.webp"
+            }
+          },
+          "hash": "project_details_image_one_190080e235",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 51.55,
+          "url": "/cms/project_details_image_one_190080e235.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.334Z",
+          "updatedAt": "2026-11-27T18:18:43.370Z",
+          "publishedAt": "2026-11-27T18:18:43.334Z"
+        },
+        {
+          "id": 8,
+          "documentId": "j0lhd742ncqunh9px2yydusv",
+          "name": "project_details_image_two.webp",
+          "alternativeText": "Project gallery image 2",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_two.webp",
+              "hash": "thumbnail_project_details_image_two_f952966d21",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 4.67,
+              "sizeInBytes": 4672,
+              "url": "/cms/thumbnail_project_details_image_two_f952966d21.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_two.webp",
+              "hash": "small_project_details_image_two_f952966d21",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 25.85,
+              "sizeInBytes": 25846,
+              "url": "/cms/small_project_details_image_two_f952966d21.webp"
+            }
+          },
+          "hash": "project_details_image_two_f952966d21",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 50.19,
+          "url": "/cms/project_details_image_two_f952966d21.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.337Z",
+          "updatedAt": "2026-11-27T18:18:43.358Z",
+          "publishedAt": "2026-11-27T18:18:43.337Z"
+        },
+        {
+          "id": 6,
+          "documentId": "zn1uejcagwgty7a0wd5lbu53",
+          "name": "project_details_image_three.webp",
+          "alternativeText": "Project gallery image 3",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_three.webp",
+              "hash": "thumbnail_project_details_image_three_d409b24aa2",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 4.98,
+              "sizeInBytes": 4984,
+              "url": "/cms/thumbnail_project_details_image_three_d409b24aa2.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_three.webp",
+              "hash": "small_project_details_image_three_d409b24aa2",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 22.73,
+              "sizeInBytes": 22728,
+              "url": "/cms/small_project_details_image_three_d409b24aa2.webp"
+            }
+          },
+          "hash": "project_details_image_three_d409b24aa2",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 39.81,
+          "url": "/cms/project_details_image_three_d409b24aa2.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.318Z",
+          "updatedAt": "2026-11-27T18:18:43.347Z",
+          "publishedAt": "2026-11-27T18:18:43.318Z"
+        },
+        {
+          "id": 9,
+          "documentId": "cd8jt68y587mk7cfdfvurhtz",
+          "name": "project_details_image_four.webp",
+          "alternativeText": "Project gallery image 4",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_four.webp",
+              "hash": "thumbnail_project_details_image_four_2f5642c4aa",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 5.26,
+              "sizeInBytes": 5260,
+              "url": "/cms/thumbnail_project_details_image_four_2f5642c4aa.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_four.webp",
+              "hash": "small_project_details_image_four_2f5642c4aa",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 24.3,
+              "sizeInBytes": 24298,
+              "url": "/cms/small_project_details_image_four_2f5642c4aa.webp"
+            }
+          },
+          "hash": "project_details_image_four_2f5642c4aa",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 41.37,
+          "url": "/cms/project_details_image_four_2f5642c4aa.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.339Z",
+          "updatedAt": "2026-11-27T18:18:43.363Z",
+          "publishedAt": "2026-11-27T18:18:43.339Z"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "documentId": "mq7ov43p26tk5moa372gk0pd",
+      "name": "Sunset Reading Nook",
+      "slug": "sunset-reading-nook",
+      "location": "Brooklyn, USA",
+      "yearCompleted": "2021",
+      "projectType": "Commercial",
+      "order": 2,
+      "createdAt": "2026-11-27T18:18:14.432Z",
+      "updatedAt": "2026-11-27T18:18:43.603Z",
+      "publishedAt": "2026-11-27T18:18:43.613Z",
+      "image": {
+        "id": 10,
+        "documentId": "obbl1qbqjeqc8v7zv8y12swe",
+        "name": "project_gallery_image_two.webp",
+        "alternativeText": "Sunset Reading Nook",
+        "caption": null,
+        "focalPoint": null,
+        "width": 693,
+        "height": 736,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_project_gallery_image_two.webp",
+            "hash": "thumbnail_project_gallery_image_two_e905288ef5",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 147,
+            "height": 156,
+            "size": 4.71,
+            "sizeInBytes": 4712,
+            "url": "/cms/thumbnail_project_gallery_image_two_e905288ef5.webp"
+          },
+          "small": {
+            "name": "small_project_gallery_image_two.webp",
+            "hash": "small_project_gallery_image_two_e905288ef5",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 471,
+            "height": 500,
+            "size": 22.54,
+            "sizeInBytes": 22542,
+            "url": "/cms/small_project_gallery_image_two_e905288ef5.webp"
+          }
+        },
+        "hash": "project_gallery_image_two_e905288ef5",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 39.33,
+        "url": "/cms/project_gallery_image_two_e905288ef5.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T18:18:43.484Z",
+        "updatedAt": "2026-11-27T18:18:43.489Z",
+        "publishedAt": "2026-11-27T18:18:43.484Z"
+      },
+      "cardImage": {
+        "id": 11,
+        "documentId": "uhvbro9kexrp28wg93sj9eya",
+        "name": "project_image_two.webp",
+        "alternativeText": "Sunset Reading Nook",
+        "caption": null,
+        "focalPoint": null,
+        "width": 693,
+        "height": 736,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_project_image_two.webp",
+            "hash": "thumbnail_project_image_two_11ebb86a23",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 147,
+            "height": 156,
+            "size": 4.98,
+            "sizeInBytes": 4978,
+            "url": "/cms/thumbnail_project_image_two_11ebb86a23.webp"
+          },
+          "small": {
+            "name": "small_project_image_two.webp",
+            "hash": "small_project_image_two_11ebb86a23",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 471,
+            "height": 500,
+            "size": 27.64,
+            "sizeInBytes": 27642,
+            "url": "/cms/small_project_image_two_11ebb86a23.webp"
+          }
+        },
+        "hash": "project_image_two_11ebb86a23",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 57.79,
+        "url": "/cms/project_image_two_11ebb86a23.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T18:18:43.581Z",
+        "updatedAt": "2026-11-27T18:18:43.587Z",
+        "publishedAt": "2026-11-27T18:18:43.581Z"
+      },
+      "gallery": [
+        {
+          "id": 7,
+          "documentId": "u5cvc748e96k53c88208glgv",
+          "name": "project_details_image_one.webp",
+          "alternativeText": "Project gallery image 1",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_one.webp",
+              "hash": "thumbnail_project_details_image_one_190080e235",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 5.31,
+              "sizeInBytes": 5306,
+              "url": "/cms/thumbnail_project_details_image_one_190080e235.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_one.webp",
+              "hash": "small_project_details_image_one_190080e235",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 27.31,
+              "sizeInBytes": 27314,
+              "url": "/cms/small_project_details_image_one_190080e235.webp"
+            }
+          },
+          "hash": "project_details_image_one_190080e235",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 51.55,
+          "url": "/cms/project_details_image_one_190080e235.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.334Z",
+          "updatedAt": "2026-11-27T18:18:43.370Z",
+          "publishedAt": "2026-11-27T18:18:43.334Z"
+        },
+        {
+          "id": 8,
+          "documentId": "j0lhd742ncqunh9px2yydusv",
+          "name": "project_details_image_two.webp",
+          "alternativeText": "Project gallery image 2",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_two.webp",
+              "hash": "thumbnail_project_details_image_two_f952966d21",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 4.67,
+              "sizeInBytes": 4672,
+              "url": "/cms/thumbnail_project_details_image_two_f952966d21.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_two.webp",
+              "hash": "small_project_details_image_two_f952966d21",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 25.85,
+              "sizeInBytes": 25846,
+              "url": "/cms/small_project_details_image_two_f952966d21.webp"
+            }
+          },
+          "hash": "project_details_image_two_f952966d21",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 50.19,
+          "url": "/cms/project_details_image_two_f952966d21.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.337Z",
+          "updatedAt": "2026-11-27T18:18:43.358Z",
+          "publishedAt": "2026-11-27T18:18:43.337Z"
+        },
+        {
+          "id": 6,
+          "documentId": "zn1uejcagwgty7a0wd5lbu53",
+          "name": "project_details_image_three.webp",
+          "alternativeText": "Project gallery image 3",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_three.webp",
+              "hash": "thumbnail_project_details_image_three_d409b24aa2",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 4.98,
+              "sizeInBytes": 4984,
+              "url": "/cms/thumbnail_project_details_image_three_d409b24aa2.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_three.webp",
+              "hash": "small_project_details_image_three_d409b24aa2",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 22.73,
+              "sizeInBytes": 22728,
+              "url": "/cms/small_project_details_image_three_d409b24aa2.webp"
+            }
+          },
+          "hash": "project_details_image_three_d409b24aa2",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 39.81,
+          "url": "/cms/project_details_image_three_d409b24aa2.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.318Z",
+          "updatedAt": "2026-11-27T18:18:43.347Z",
+          "publishedAt": "2026-11-27T18:18:43.318Z"
+        },
+        {
+          "id": 9,
+          "documentId": "cd8jt68y587mk7cfdfvurhtz",
+          "name": "project_details_image_four.webp",
+          "alternativeText": "Project gallery image 4",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_four.webp",
+              "hash": "thumbnail_project_details_image_four_2f5642c4aa",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 5.26,
+              "sizeInBytes": 5260,
+              "url": "/cms/thumbnail_project_details_image_four_2f5642c4aa.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_four.webp",
+              "hash": "small_project_details_image_four_2f5642c4aa",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 24.3,
+              "sizeInBytes": 24298,
+              "url": "/cms/small_project_details_image_four_2f5642c4aa.webp"
+            }
+          },
+          "hash": "project_details_image_four_2f5642c4aa",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 41.37,
+          "url": "/cms/project_details_image_four_2f5642c4aa.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.339Z",
+          "updatedAt": "2026-11-27T18:18:43.363Z",
+          "publishedAt": "2026-11-27T18:18:43.339Z"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "documentId": "bpwp05e5bwo9h1kn28p51hs5",
+      "name": "Candlelit Bohemian Lounge",
+      "slug": "candlelit-bohemian-lounge",
+      "location": "Paris, France",
+      "yearCompleted": "2021",
+      "projectType": "Hospitality",
+      "order": 3,
+      "createdAt": "2026-11-27T18:18:14.457Z",
+      "updatedAt": "2026-11-27T18:18:43.743Z",
+      "publishedAt": "2026-11-27T18:18:43.751Z",
+      "image": {
+        "id": 12,
+        "documentId": "qn80hqm42tw1ertidstgtqyg",
+        "name": "project_image_three.webp",
+        "alternativeText": "Candlelit Bohemian Lounge",
+        "caption": null,
+        "focalPoint": null,
+        "width": 693,
+        "height": 736,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_project_image_three.webp",
+            "hash": "thumbnail_project_image_three_708ac2ac31",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 147,
+            "height": 156,
+            "size": 5.82,
+            "sizeInBytes": 5820,
+            "url": "/cms/thumbnail_project_image_three_708ac2ac31.webp"
+          },
+          "small": {
+            "name": "small_project_image_three.webp",
+            "hash": "small_project_image_three_708ac2ac31",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 471,
+            "height": 500,
+            "size": 34.63,
+            "sizeInBytes": 34626,
+            "url": "/cms/small_project_image_three_708ac2ac31.webp"
+          }
+        },
+        "hash": "project_image_three_708ac2ac31",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 75.74,
+        "url": "/cms/project_image_three_708ac2ac31.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T18:18:43.721Z",
+        "updatedAt": "2026-11-27T18:18:43.726Z",
+        "publishedAt": "2026-11-27T18:18:43.721Z"
+      },
+      "cardImage": {
+        "id": 12,
+        "documentId": "qn80hqm42tw1ertidstgtqyg",
+        "name": "project_image_three.webp",
+        "alternativeText": "Candlelit Bohemian Lounge",
+        "caption": null,
+        "focalPoint": null,
+        "width": 693,
+        "height": 736,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_project_image_three.webp",
+            "hash": "thumbnail_project_image_three_708ac2ac31",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 147,
+            "height": 156,
+            "size": 5.82,
+            "sizeInBytes": 5820,
+            "url": "/cms/thumbnail_project_image_three_708ac2ac31.webp"
+          },
+          "small": {
+            "name": "small_project_image_three.webp",
+            "hash": "small_project_image_three_708ac2ac31",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 471,
+            "height": 500,
+            "size": 34.63,
+            "sizeInBytes": 34626,
+            "url": "/cms/small_project_image_three_708ac2ac31.webp"
+          }
+        },
+        "hash": "project_image_three_708ac2ac31",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 75.74,
+        "url": "/cms/project_image_three_708ac2ac31.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T18:18:43.721Z",
+        "updatedAt": "2026-11-27T18:18:43.726Z",
+        "publishedAt": "2026-11-27T18:18:43.721Z"
+      },
+      "gallery": [
+        {
+          "id": 7,
+          "documentId": "u5cvc748e96k53c88208glgv",
+          "name": "project_details_image_one.webp",
+          "alternativeText": "Project gallery image 1",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_one.webp",
+              "hash": "thumbnail_project_details_image_one_190080e235",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 5.31,
+              "sizeInBytes": 5306,
+              "url": "/cms/thumbnail_project_details_image_one_190080e235.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_one.webp",
+              "hash": "small_project_details_image_one_190080e235",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 27.31,
+              "sizeInBytes": 27314,
+              "url": "/cms/small_project_details_image_one_190080e235.webp"
+            }
+          },
+          "hash": "project_details_image_one_190080e235",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 51.55,
+          "url": "/cms/project_details_image_one_190080e235.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.334Z",
+          "updatedAt": "2026-11-27T18:18:43.370Z",
+          "publishedAt": "2026-11-27T18:18:43.334Z"
+        },
+        {
+          "id": 8,
+          "documentId": "j0lhd742ncqunh9px2yydusv",
+          "name": "project_details_image_two.webp",
+          "alternativeText": "Project gallery image 2",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_two.webp",
+              "hash": "thumbnail_project_details_image_two_f952966d21",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 4.67,
+              "sizeInBytes": 4672,
+              "url": "/cms/thumbnail_project_details_image_two_f952966d21.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_two.webp",
+              "hash": "small_project_details_image_two_f952966d21",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 25.85,
+              "sizeInBytes": 25846,
+              "url": "/cms/small_project_details_image_two_f952966d21.webp"
+            }
+          },
+          "hash": "project_details_image_two_f952966d21",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 50.19,
+          "url": "/cms/project_details_image_two_f952966d21.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.337Z",
+          "updatedAt": "2026-11-27T18:18:43.358Z",
+          "publishedAt": "2026-11-27T18:18:43.337Z"
+        },
+        {
+          "id": 6,
+          "documentId": "zn1uejcagwgty7a0wd5lbu53",
+          "name": "project_details_image_three.webp",
+          "alternativeText": "Project gallery image 3",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_three.webp",
+              "hash": "thumbnail_project_details_image_three_d409b24aa2",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 4.98,
+              "sizeInBytes": 4984,
+              "url": "/cms/thumbnail_project_details_image_three_d409b24aa2.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_three.webp",
+              "hash": "small_project_details_image_three_d409b24aa2",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 22.73,
+              "sizeInBytes": 22728,
+              "url": "/cms/small_project_details_image_three_d409b24aa2.webp"
+            }
+          },
+          "hash": "project_details_image_three_d409b24aa2",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 39.81,
+          "url": "/cms/project_details_image_three_d409b24aa2.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.318Z",
+          "updatedAt": "2026-11-27T18:18:43.347Z",
+          "publishedAt": "2026-11-27T18:18:43.318Z"
+        },
+        {
+          "id": 9,
+          "documentId": "cd8jt68y587mk7cfdfvurhtz",
+          "name": "project_details_image_four.webp",
+          "alternativeText": "Project gallery image 4",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_four.webp",
+              "hash": "thumbnail_project_details_image_four_2f5642c4aa",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 5.26,
+              "sizeInBytes": 5260,
+              "url": "/cms/thumbnail_project_details_image_four_2f5642c4aa.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_four.webp",
+              "hash": "small_project_details_image_four_2f5642c4aa",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 24.3,
+              "sizeInBytes": 24298,
+              "url": "/cms/small_project_details_image_four_2f5642c4aa.webp"
+            }
+          },
+          "hash": "project_details_image_four_2f5642c4aa",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 41.37,
+          "url": "/cms/project_details_image_four_2f5642c4aa.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.339Z",
+          "updatedAt": "2026-11-27T18:18:43.363Z",
+          "publishedAt": "2026-11-27T18:18:43.339Z"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "documentId": "zmdqzwzbjs0qxmk2zbl3wiq0",
+      "name": "Rustic Hearth Retreat",
+      "slug": "rustic-hearth-retreat",
+      "location": "London, UK",
+      "yearCompleted": "2020",
+      "projectType": "Hospitality",
+      "order": 4,
+      "createdAt": "2026-11-27T18:18:14.481Z",
+      "updatedAt": "2026-11-27T18:18:43.909Z",
+      "publishedAt": "2026-11-27T18:18:43.918Z",
+      "image": {
+        "id": 13,
+        "documentId": "ly8ogyyk4b8lmn626qnxxjx7",
+        "name": "project_image_four.webp",
+        "alternativeText": "Rustic Hearth Retreat",
+        "caption": null,
+        "focalPoint": null,
+        "width": 693,
+        "height": 736,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_project_image_four.webp",
+            "hash": "thumbnail_project_image_four_3b0580014a",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 147,
+            "height": 156,
+            "size": 4.56,
+            "sizeInBytes": 4556,
+            "url": "/cms/thumbnail_project_image_four_3b0580014a.webp"
+          },
+          "small": {
+            "name": "small_project_image_four.webp",
+            "hash": "small_project_image_four_3b0580014a",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 471,
+            "height": 500,
+            "size": 32.95,
+            "sizeInBytes": 32948,
+            "url": "/cms/small_project_image_four_3b0580014a.webp"
+          }
+        },
+        "hash": "project_image_four_3b0580014a",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 86.28,
+        "url": "/cms/project_image_four_3b0580014a.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T18:18:43.894Z",
+        "updatedAt": "2026-11-27T18:18:43.898Z",
+        "publishedAt": "2026-11-27T18:18:43.894Z"
+      },
+      "cardImage": {
+        "id": 13,
+        "documentId": "ly8ogyyk4b8lmn626qnxxjx7",
+        "name": "project_image_four.webp",
+        "alternativeText": "Rustic Hearth Retreat",
+        "caption": null,
+        "focalPoint": null,
+        "width": 693,
+        "height": 736,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_project_image_four.webp",
+            "hash": "thumbnail_project_image_four_3b0580014a",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 147,
+            "height": 156,
+            "size": 4.56,
+            "sizeInBytes": 4556,
+            "url": "/cms/thumbnail_project_image_four_3b0580014a.webp"
+          },
+          "small": {
+            "name": "small_project_image_four.webp",
+            "hash": "small_project_image_four_3b0580014a",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 471,
+            "height": 500,
+            "size": 32.95,
+            "sizeInBytes": 32948,
+            "url": "/cms/small_project_image_four_3b0580014a.webp"
+          }
+        },
+        "hash": "project_image_four_3b0580014a",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 86.28,
+        "url": "/cms/project_image_four_3b0580014a.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T18:18:43.894Z",
+        "updatedAt": "2026-11-27T18:18:43.898Z",
+        "publishedAt": "2026-11-27T18:18:43.894Z"
+      },
+      "gallery": [
+        {
+          "id": 7,
+          "documentId": "u5cvc748e96k53c88208glgv",
+          "name": "project_details_image_one.webp",
+          "alternativeText": "Project gallery image 1",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_one.webp",
+              "hash": "thumbnail_project_details_image_one_190080e235",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 5.31,
+              "sizeInBytes": 5306,
+              "url": "/cms/thumbnail_project_details_image_one_190080e235.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_one.webp",
+              "hash": "small_project_details_image_one_190080e235",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 27.31,
+              "sizeInBytes": 27314,
+              "url": "/cms/small_project_details_image_one_190080e235.webp"
+            }
+          },
+          "hash": "project_details_image_one_190080e235",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 51.55,
+          "url": "/cms/project_details_image_one_190080e235.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.334Z",
+          "updatedAt": "2026-11-27T18:18:43.370Z",
+          "publishedAt": "2026-11-27T18:18:43.334Z"
+        },
+        {
+          "id": 8,
+          "documentId": "j0lhd742ncqunh9px2yydusv",
+          "name": "project_details_image_two.webp",
+          "alternativeText": "Project gallery image 2",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_two.webp",
+              "hash": "thumbnail_project_details_image_two_f952966d21",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 4.67,
+              "sizeInBytes": 4672,
+              "url": "/cms/thumbnail_project_details_image_two_f952966d21.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_two.webp",
+              "hash": "small_project_details_image_two_f952966d21",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 25.85,
+              "sizeInBytes": 25846,
+              "url": "/cms/small_project_details_image_two_f952966d21.webp"
+            }
+          },
+          "hash": "project_details_image_two_f952966d21",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 50.19,
+          "url": "/cms/project_details_image_two_f952966d21.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.337Z",
+          "updatedAt": "2026-11-27T18:18:43.358Z",
+          "publishedAt": "2026-11-27T18:18:43.337Z"
+        },
+        {
+          "id": 6,
+          "documentId": "zn1uejcagwgty7a0wd5lbu53",
+          "name": "project_details_image_three.webp",
+          "alternativeText": "Project gallery image 3",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_three.webp",
+              "hash": "thumbnail_project_details_image_three_d409b24aa2",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 4.98,
+              "sizeInBytes": 4984,
+              "url": "/cms/thumbnail_project_details_image_three_d409b24aa2.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_three.webp",
+              "hash": "small_project_details_image_three_d409b24aa2",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 22.73,
+              "sizeInBytes": 22728,
+              "url": "/cms/small_project_details_image_three_d409b24aa2.webp"
+            }
+          },
+          "hash": "project_details_image_three_d409b24aa2",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 39.81,
+          "url": "/cms/project_details_image_three_d409b24aa2.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.318Z",
+          "updatedAt": "2026-11-27T18:18:43.347Z",
+          "publishedAt": "2026-11-27T18:18:43.318Z"
+        },
+        {
+          "id": 9,
+          "documentId": "cd8jt68y587mk7cfdfvurhtz",
+          "name": "project_details_image_four.webp",
+          "alternativeText": "Project gallery image 4",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_four.webp",
+              "hash": "thumbnail_project_details_image_four_2f5642c4aa",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 5.26,
+              "sizeInBytes": 5260,
+              "url": "/cms/thumbnail_project_details_image_four_2f5642c4aa.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_four.webp",
+              "hash": "small_project_details_image_four_2f5642c4aa",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 24.3,
+              "sizeInBytes": 24298,
+              "url": "/cms/small_project_details_image_four_2f5642c4aa.webp"
+            }
+          },
+          "hash": "project_details_image_four_2f5642c4aa",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 41.37,
+          "url": "/cms/project_details_image_four_2f5642c4aa.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.339Z",
+          "updatedAt": "2026-11-27T18:18:43.363Z",
+          "publishedAt": "2026-11-27T18:18:43.339Z"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "documentId": "kftbixehzbk5b5xe6wttkfy2",
+      "name": "Retro Luxe Lounge",
+      "slug": "retro-luxe-lounge",
+      "location": "New York, USA",
+      "yearCompleted": "2024",
+      "projectType": "Commercial",
+      "order": 5,
+      "createdAt": "2026-11-27T18:18:14.505Z",
+      "updatedAt": "2026-11-27T18:18:44.664Z",
+      "publishedAt": "2026-11-27T18:18:44.676Z",
+      "image": {
+        "id": 14,
+        "documentId": "fcr4ytmtdthoy0dk1szscupu",
+        "name": "project_image_five.png",
+        "alternativeText": "Retro Luxe Lounge",
+        "caption": null,
+        "focalPoint": null,
+        "width": 693,
+        "height": 736,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_project_image_five.png",
+            "hash": "thumbnail_project_image_five_4758c2feac",
+            "ext": ".png",
+            "mime": "image/png",
+            "path": null,
+            "width": 147,
+            "height": 156,
+            "size": 56.03,
+            "sizeInBytes": 56031,
+            "url": "/cms/thumbnail_project_image_five_4758c2feac.png"
+          },
+          "small": {
+            "name": "small_project_image_five.png",
+            "hash": "small_project_image_five_4758c2feac",
+            "ext": ".png",
+            "mime": "image/png",
+            "path": null,
+            "width": 471,
+            "height": 500,
+            "size": 502.9,
+            "sizeInBytes": 502898,
+            "url": "/cms/small_project_image_five_4758c2feac.png"
+          }
+        },
+        "hash": "project_image_five_4758c2feac",
+        "ext": ".png",
+        "mime": "image/png",
+        "size": 282.49,
+        "url": "/cms/project_image_five_4758c2feac.png",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T18:18:44.516Z",
+        "updatedAt": "2026-11-27T18:18:44.525Z",
+        "publishedAt": "2026-11-27T18:18:44.516Z"
+      },
+      "cardImage": {
+        "id": 15,
+        "documentId": "q1nx7o2sud648udx8yaee1t0",
+        "name": "project_image_five.webp",
+        "alternativeText": "Retro Luxe Lounge",
+        "caption": null,
+        "focalPoint": null,
+        "width": 693,
+        "height": 736,
+        "formats": {
+          "thumbnail": {
+            "name": "thumbnail_project_image_five.webp",
+            "hash": "thumbnail_project_image_five_531f4c8b4f",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 147,
+            "height": 156,
+            "size": 4.88,
+            "sizeInBytes": 4880,
+            "url": "/cms/thumbnail_project_image_five_531f4c8b4f.webp"
+          },
+          "small": {
+            "name": "small_project_image_five.webp",
+            "hash": "small_project_image_five_531f4c8b4f",
+            "ext": ".webp",
+            "mime": "image/webp",
+            "path": null,
+            "width": 471,
+            "height": 500,
+            "size": 32.61,
+            "sizeInBytes": 32614,
+            "url": "/cms/small_project_image_five_531f4c8b4f.webp"
+          }
+        },
+        "hash": "project_image_five_531f4c8b4f",
+        "ext": ".webp",
+        "mime": "image/webp",
+        "size": 76.61,
+        "url": "/cms/project_image_five_531f4c8b4f.webp",
+        "previewUrl": null,
+        "provider": "local",
+        "provider_metadata": null,
+        "createdAt": "2026-11-27T18:18:44.638Z",
+        "updatedAt": "2026-11-27T18:18:44.645Z",
+        "publishedAt": "2026-11-27T18:18:44.638Z"
+      },
+      "gallery": [
+        {
+          "id": 7,
+          "documentId": "u5cvc748e96k53c88208glgv",
+          "name": "project_details_image_one.webp",
+          "alternativeText": "Project gallery image 1",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_one.webp",
+              "hash": "thumbnail_project_details_image_one_190080e235",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 5.31,
+              "sizeInBytes": 5306,
+              "url": "/cms/thumbnail_project_details_image_one_190080e235.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_one.webp",
+              "hash": "small_project_details_image_one_190080e235",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 27.31,
+              "sizeInBytes": 27314,
+              "url": "/cms/small_project_details_image_one_190080e235.webp"
+            }
+          },
+          "hash": "project_details_image_one_190080e235",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 51.55,
+          "url": "/cms/project_details_image_one_190080e235.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.334Z",
+          "updatedAt": "2026-11-27T18:18:43.370Z",
+          "publishedAt": "2026-11-27T18:18:43.334Z"
+        },
+        {
+          "id": 8,
+          "documentId": "j0lhd742ncqunh9px2yydusv",
+          "name": "project_details_image_two.webp",
+          "alternativeText": "Project gallery image 2",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_two.webp",
+              "hash": "thumbnail_project_details_image_two_f952966d21",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 4.67,
+              "sizeInBytes": 4672,
+              "url": "/cms/thumbnail_project_details_image_two_f952966d21.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_two.webp",
+              "hash": "small_project_details_image_two_f952966d21",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 25.85,
+              "sizeInBytes": 25846,
+              "url": "/cms/small_project_details_image_two_f952966d21.webp"
+            }
+          },
+          "hash": "project_details_image_two_f952966d21",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 50.19,
+          "url": "/cms/project_details_image_two_f952966d21.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.337Z",
+          "updatedAt": "2026-11-27T18:18:43.358Z",
+          "publishedAt": "2026-11-27T18:18:43.337Z"
+        },
+        {
+          "id": 6,
+          "documentId": "zn1uejcagwgty7a0wd5lbu53",
+          "name": "project_details_image_three.webp",
+          "alternativeText": "Project gallery image 3",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_three.webp",
+              "hash": "thumbnail_project_details_image_three_d409b24aa2",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 4.98,
+              "sizeInBytes": 4984,
+              "url": "/cms/thumbnail_project_details_image_three_d409b24aa2.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_three.webp",
+              "hash": "small_project_details_image_three_d409b24aa2",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 22.73,
+              "sizeInBytes": 22728,
+              "url": "/cms/small_project_details_image_three_d409b24aa2.webp"
+            }
+          },
+          "hash": "project_details_image_three_d409b24aa2",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 39.81,
+          "url": "/cms/project_details_image_three_d409b24aa2.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.318Z",
+          "updatedAt": "2026-11-27T18:18:43.347Z",
+          "publishedAt": "2026-11-27T18:18:43.318Z"
+        },
+        {
+          "id": 9,
+          "documentId": "cd8jt68y587mk7cfdfvurhtz",
+          "name": "project_details_image_four.webp",
+          "alternativeText": "Project gallery image 4",
+          "caption": null,
+          "focalPoint": null,
+          "width": 693,
+          "height": 641,
+          "formats": {
+            "thumbnail": {
+              "name": "thumbnail_project_details_image_four.webp",
+              "hash": "thumbnail_project_details_image_four_2f5642c4aa",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 169,
+              "height": 156,
+              "size": 5.26,
+              "sizeInBytes": 5260,
+              "url": "/cms/thumbnail_project_details_image_four_2f5642c4aa.webp"
+            },
+            "small": {
+              "name": "small_project_details_image_four.webp",
+              "hash": "small_project_details_image_four_2f5642c4aa",
+              "ext": ".webp",
+              "mime": "image/webp",
+              "path": null,
+              "width": 500,
+              "height": 462,
+              "size": 24.3,
+              "sizeInBytes": 24298,
+              "url": "/cms/small_project_details_image_four_2f5642c4aa.webp"
+            }
+          },
+          "hash": "project_details_image_four_2f5642c4aa",
+          "ext": ".webp",
+          "mime": "image/webp",
+          "size": 41.37,
+          "url": "/cms/project_details_image_four_2f5642c4aa.webp",
+          "previewUrl": null,
+          "provider": "local",
+          "provider_metadata": null,
+          "createdAt": "2026-11-27T18:18:43.339Z",
+          "updatedAt": "2026-11-27T18:18:43.363Z",
+          "publishedAt": "2026-11-27T18:18:43.339Z"
+        }
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "id": 15,
+      "documentId": "xydtz0dnox6gustxacuhmnox",
+      "title": "Choosing the Perfect Color Palette for Your Home",
+      "slug": "choosing-the-perfect-color-palette-for-your-home",
+      "summary": "Learn expert tips on selecting the right colors to enhance your space and mood.",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before selecting colors, it’s essential to understand their psychological impact. Warm colors like red, orange, and yellow create energy and warmth, making them great for social spaces like living rooms and dining areas. Cool colors such as blue, green, and gray evoke a sense of calm and relaxation, making them ideal for bedrooms and bathrooms. Neutral shades like white, beige, and taupe provide a timeless and versatile foundation that works well in any room."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Look for color inspiration in nature, artwork, or even your favorite fashion pieces. If you love the ocean, consider a palette of soft blues and sandy neutrals. If you’re drawn to earthy tones, opt for deep greens, warm browns, and terracotta shades. Your personal preferences and lifestyle should guide your choices, ensuring that your home reflects your personality."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before painting an entire room, test a few samples on your walls. Observe how they look in natural and artificial light and how they complement your furniture and décor. Many paint brands offer sample pots, which allow you to experiment before making a final decision."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Choosing the perfect color palette requires a mix of creativity and practical thinking"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "By considering color psychology, lighting, and balance, you can create a cohesive and beautiful home that reflects your style. Whether you prefer soft neutrals, bold statement hues, or nature-inspired shades, the right colors will bring warmth and personality to your space."
+            }
+          ]
+        }
+      ],
+      "readTime": "3 Min Read",
+      "date": "2025-06-21",
+      "createdAt": "2026-11-27T18:18:14.581Z",
+      "updatedAt": "2026-11-27T18:18:44.800Z",
+      "publishedAt": "2026-11-27T18:18:44.809Z"
+    },
+    {
+      "id": 14,
+      "documentId": "alkqor27wo0kipg4sl009xup",
+      "title": "Small Space, Big Impact: Smart Interior Design Hacks",
+      "slug": "small-space-big-impact-smart-interior-design-hacks",
+      "summary": "Maximize small spaces with clever design tricks and space-saving solutions.",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before selecting colors, it’s essential to understand their psychological impact. Warm colors like red, orange, and yellow create energy and warmth, making them great for social spaces like living rooms and dining areas. Cool colors such as blue, green, and gray evoke a sense of calm and relaxation, making them ideal for bedrooms and bathrooms. Neutral shades like white, beige, and taupe provide a timeless and versatile foundation that works well in any room."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Look for color inspiration in nature, artwork, or even your favorite fashion pieces. If you love the ocean, consider a palette of soft blues and sandy neutrals. If you’re drawn to earthy tones, opt for deep greens, warm browns, and terracotta shades. Your personal preferences and lifestyle should guide your choices, ensuring that your home reflects your personality."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before painting an entire room, test a few samples on your walls. Observe how they look in natural and artificial light and how they complement your furniture and décor. Many paint brands offer sample pots, which allow you to experiment before making a final decision."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Choosing the perfect color palette requires a mix of creativity and practical thinking"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "By considering color psychology, lighting, and balance, you can create a cohesive and beautiful home that reflects your style. Whether you prefer soft neutrals, bold statement hues, or nature-inspired shades, the right colors will bring warmth and personality to your space."
+            }
+          ]
+        }
+      ],
+      "readTime": "3 Min Read",
+      "date": "2025-06-21",
+      "createdAt": "2026-11-27T18:18:14.566Z",
+      "updatedAt": "2026-11-27T18:18:44.772Z",
+      "publishedAt": "2026-11-27T18:18:44.779Z"
+    },
+    {
+      "id": 13,
+      "documentId": "ha65395tqk4u67jff8nwll0g",
+      "title": "The Power of Lighting: How to Transform Your Interiors",
+      "slug": "the-power-of-lighting-how-to-transform-your-interiors",
+      "summary": "Explore how different lighting styles can change the ambiance of any room.",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before selecting colors, it’s essential to understand their psychological impact. Warm colors like red, orange, and yellow create energy and warmth, making them great for social spaces like living rooms and dining areas. Cool colors such as blue, green, and gray evoke a sense of calm and relaxation, making them ideal for bedrooms and bathrooms. Neutral shades like white, beige, and taupe provide a timeless and versatile foundation that works well in any room."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Look for color inspiration in nature, artwork, or even your favorite fashion pieces. If you love the ocean, consider a palette of soft blues and sandy neutrals. If you’re drawn to earthy tones, opt for deep greens, warm browns, and terracotta shades. Your personal preferences and lifestyle should guide your choices, ensuring that your home reflects your personality."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before painting an entire room, test a few samples on your walls. Observe how they look in natural and artificial light and how they complement your furniture and décor. Many paint brands offer sample pots, which allow you to experiment before making a final decision."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Choosing the perfect color palette requires a mix of creativity and practical thinking"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "By considering color psychology, lighting, and balance, you can create a cohesive and beautiful home that reflects your style. Whether you prefer soft neutrals, bold statement hues, or nature-inspired shades, the right colors will bring warmth and personality to your space."
+            }
+          ]
+        }
+      ],
+      "readTime": "3 Min Read",
+      "date": "2025-06-21",
+      "createdAt": "2026-11-27T18:18:14.552Z",
+      "updatedAt": "2026-11-27T18:18:44.746Z",
+      "publishedAt": "2026-11-27T18:18:44.753Z"
+    },
+    {
+      "id": 12,
+      "documentId": "lf0ssb0ausw837qs6djtys77",
+      "title": "Luxury vs. Minimalism: Which Interior Style Suits You?",
+      "slug": "luxury-vs-minimalism-which-interior-style-suits-you",
+      "summary": "Dive into the debate between opulent luxury and sleek minimalism in modern interiors.",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before selecting colors, it’s essential to understand their psychological impact. Warm colors like red, orange, and yellow create energy and warmth, making them great for social spaces like living rooms and dining areas. Cool colors such as blue, green, and gray evoke a sense of calm and relaxation, making them ideal for bedrooms and bathrooms. Neutral shades like white, beige, and taupe provide a timeless and versatile foundation that works well in any room."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Look for color inspiration in nature, artwork, or even your favorite fashion pieces. If you love the ocean, consider a palette of soft blues and sandy neutrals. If you’re drawn to earthy tones, opt for deep greens, warm browns, and terracotta shades. Your personal preferences and lifestyle should guide your choices, ensuring that your home reflects your personality."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before painting an entire room, test a few samples on your walls. Observe how they look in natural and artificial light and how they complement your furniture and décor. Many paint brands offer sample pots, which allow you to experiment before making a final decision."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Choosing the perfect color palette requires a mix of creativity and practical thinking"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "By considering color psychology, lighting, and balance, you can create a cohesive and beautiful home that reflects your style. Whether you prefer soft neutrals, bold statement hues, or nature-inspired shades, the right colors will bring warmth and personality to your space."
+            }
+          ]
+        }
+      ],
+      "readTime": "3 Min Read",
+      "date": "2025-06-21",
+      "createdAt": "2026-11-27T18:18:14.539Z",
+      "updatedAt": "2026-11-27T18:18:44.722Z",
+      "publishedAt": "2026-11-27T18:18:44.729Z"
+    },
+    {
+      "id": 11,
+      "documentId": "mcy3bau4qxotqtb8cc8waub8",
+      "title": "Sustainable Interior Design: Eco-Friendly Materials & Practices",
+      "slug": "sustainable-interior-design-eco-friendly-materials-practices",
+      "summary": "Learn how to create beautiful, sustainable spaces with environmentally friendly choices.",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before selecting colors, it’s essential to understand their psychological impact. Warm colors like red, orange, and yellow create energy and warmth, making them great for social spaces like living rooms and dining areas. Cool colors such as blue, green, and gray evoke a sense of calm and relaxation, making them ideal for bedrooms and bathrooms. Neutral shades like white, beige, and taupe provide a timeless and versatile foundation that works well in any room."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Look for color inspiration in nature, artwork, or even your favorite fashion pieces. If you love the ocean, consider a palette of soft blues and sandy neutrals. If you’re drawn to earthy tones, opt for deep greens, warm browns, and terracotta shades. Your personal preferences and lifestyle should guide your choices, ensuring that your home reflects your personality."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before painting an entire room, test a few samples on your walls. Observe how they look in natural and artificial light and how they complement your furniture and décor. Many paint brands offer sample pots, which allow you to experiment before making a final decision."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Choosing the perfect color palette requires a mix of creativity and practical thinking"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "By considering color psychology, lighting, and balance, you can create a cohesive and beautiful home that reflects your style. Whether you prefer soft neutrals, bold statement hues, or nature-inspired shades, the right colors will bring warmth and personality to your space."
+            }
+          ]
+        }
+      ],
+      "readTime": "3 Min Read",
+      "date": "2025-06-21",
+      "createdAt": "2026-11-27T18:18:14.523Z",
+      "updatedAt": "2026-11-27T18:18:44.697Z",
+      "publishedAt": "2026-11-27T18:18:44.705Z"
+    }
+  ]
+}

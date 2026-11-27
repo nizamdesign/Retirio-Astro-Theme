@@ -1,0 +1,45 @@
+---
+import ProjectCard from '../../cards/ProjectCard.astro';
+import { getProjects } from '../../../lib/content';
+
+const projects = await getProjects();
+---
+
+<section class="projects-section-v2 page-top-gap">
+  <div class="w-layout-blockcontainer main-container w-container">
+    <div class="projects-contents-wrapper">
+      <div class="project-heading-block">
+        <div class="display-title-block">
+          <div class="overflow-none">
+            <h1 class="display-title one is-project-one">Transforming</h1>
+            <h1 class="display-title one is-project-one-mobile">remaking</h1>
+          </div>
+          <div class="overflow-none">
+            <h1 class="display-title two is-project-two"><span class="highlighted-text">Spaces with</span></h1>
+          </div>
+          <div class="overflow-none">
+            <h1 class="display-title three is-proect-three">Timeless Design</h1>
+          </div>
+        </div>
+      </div>
+      <div class="section-devider-block">
+        <div class="section-devider"></div>
+      </div>
+      <div class="projects-gallery-contents-wrapper-v2">
+        <div class="projects-gallery-images-wrapper-v2">
+          <div data-w-id="d638648c-868d-d1f1-fc56-43e1c1ef20fb" style="opacity:0" class="gallery-image-projects-block-v2">
+            {projects.map((project) => (
+              <div class="gallery-block-v2">
+                <div class="gallery-collection-list-wrapper w-dyn-list">
+                  <div role="list" class="gallery-collection-list w-dyn-items">
+                    <ProjectCard project={project} sizes="(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px" />
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

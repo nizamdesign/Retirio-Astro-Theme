@@ -1,0 +1,74 @@
+---
+import config from '../../config/config.json';
+import menu from '../../config/menu.json';
+
+const path = Astro.url.pathname.replace(/\/+$/, '') || '/';
+const isCurrent = (url: string) => url === path;
+const current = (url: string) => (isCurrent(url) ? { 'aria-current': 'page' } : {});
+const cls = (base: string, url: string) => (isCurrent(url) ? `${base} w--current` : base);
+const { footer, social, contact, site } = config;
+---
+
+<section data-w-id="0ec4a239-792d-ce15-038b-e9a0ecd4f390" class="footer-section">
+  <div class="footer-contents-wrapper">
+    <div class="footer-top-contents-wrapper">
+      <div data-poster-url="/videos/footer_video-poster-00001.jpg" data-video-urls="/videos/footer_video-transcode.mp4,/videos/footer_video-transcode.webm" data-autoplay="true" data-loop="true" data-wf-ignore="true" class="footer-backroundvideo w-background-video w-background-video-atom"><video id="0ec4a239-792d-ce15-038b-e9a0ecd4f392-video" autoplay="" loop="" style="background-image:url(&quot;/videos/footer_video-poster-00001.jpg&quot;)" muted="" playsinline="" data-wf-ignore="true" data-object-fit="cover" aria-hidden="true">
+          <source src="/videos/footer_video-transcode.mp4" data-wf-ignore="true" />
+          <source src="/videos/footer_video-transcode.webm" data-wf-ignore="true" />
+        </video></div>
+      <div class="footer-heading-block">
+        <a data-w-id="0ec4a239-792d-ce15-038b-e9a0ecd4f394" href="/" {...current('/')} class={cls('footer-logo-block w-inline-block', '/')}><img src={site.logo_footer} loading="lazy" alt={site.title} class="footer-logo" /></a>
+        <div data-w-id="0ec4a239-792d-ce15-038b-e9a0ecd4f396" class="footer-title-block align-center">
+          <div class="overflow-none">
+            <div class="footer-title one">{footer.title_line_one}</div>
+          </div>
+          <div class="overflow-none">
+            <div class="footer-title two">{footer.title_line_two}</div>
+          </div>
+        </div>
+        <div data-w-id="0ec4a239-792d-ce15-038b-e9a0ecd4f39b" class="footer-social-meadia-wrapper">
+          {social.map((item) => (
+            <a href={item.url} target="_blank" rel="noopener noreferrer" class="social-meadia-block w-inline-block">
+              <p class="footer-social-meadia-text">{item.name}</p>
+            </a>
+          ))}
+        </div>
+      </div>
+      <div data-w-id="0ec4a239-792d-ce15-038b-e9a0ecd4f3a8" class="footer-links-wrapper">
+        <div class="footer-liner"></div>
+        {menu.footer.map((column) => (
+          <>
+            <div class="footer-single-links-block">
+              {column.map((link, i) => (
+                <>
+                  {i > 0 && <div class="footer-liner is-hz"></div>}
+                  <a href={link.url} {...current(link.url)} class={cls('footer-link-block w-inline-block', link.url)}>
+                    <p class="footer-link-text">{link.name}</p>
+                  </a>
+                </>
+              ))}
+            </div>
+            <div class="footer-liner"></div>
+          </>
+        ))}
+      </div>
+      <div data-w-id="0ec4a239-792d-ce15-038b-e9a0ecd4f3c0" class="footer-lower-wrapper">
+        <div class="footer-lower-block">
+          <p class="footer-lower-text">{footer.credits.map((credit, i) => (
+            <>{i > 0 && ' - '}{credit.label} <a href={credit.url} target="_blank" rel="noopener noreferrer" class="footer-lower-link">{credit.name}</a></>
+          ))}
+          </p>
+        </div>
+        <div class="footer-lower-block">
+          {menu.footer_bottom.map((link, i) => (
+            <>
+              {i > 0 && <div class="dot"></div>}
+              <a href={link.url} {...current(link.url)} class={cls('footer-lower-link-text', link.url)}>{link.name}</a>
+            </>
+          ))}
+        </div>
+      </div>
+    </div>
+    <a href={`mailto:${contact.email}`} class="footer-bottom-contents-wrapper w-inline-block"><img src="/images/footer_address.webp" loading="lazy" sizes="(max-width: 3518px) 100vw, 3518px" srcset="/images/footer_address-p-500.webp 500w, /images/footer_address-p-800.webp 800w, /images/footer_address-p-1080.webp 1080w, /images/footer_address-p-1600.webp 1600w, /images/footer_address-p-2000.webp 2000w, /images/footer_address.webp 3518w" alt={`Email ${contact.email}`} class="footer-brand-image" /></a>
+  </div>
+</section>

@@ -1,0 +1,16 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import BlogsDetailsSection from '../../components/sections/blog-detail/BlogsDetailsSection.astro';
+import { getBlogPosts, type BlogPost } from '../../lib/content';
+
+export async function getStaticPaths() {
+  const posts = await getBlogPosts();
+  return posts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
+}
+
+const { post } = Astro.props as { post: BlogPost };
+---
+
+<BaseLayout wfPage="683d72a5608b2c7d963b5f19" title={post.title} description={post.summary ?? undefined} type="article">
+  <BlogsDetailsSection post={post} />
+</BaseLayout>

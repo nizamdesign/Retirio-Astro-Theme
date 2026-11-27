@@ -1,0 +1,39 @@
+---
+import StrapiImage from '../common/StrapiImage.astro';
+import { projectUrl, type Project } from '../../lib/content';
+
+export interface Props {
+  project: Project;
+  /** data-w-id of the image block that drives the hover interaction (IX2). */
+  wId?: string;
+  /** Initial IX2 state (overlay hidden, arrow scaled to 0) for cards with a hover interaction. */
+  hoverInitial?: boolean;
+  sizes?: string;
+}
+
+const { project, wId, hoverInitial = false, sizes = '100vw' } = Astro.props;
+const href = projectUrl(project.slug);
+const arrowHidden =
+  '-webkit-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0, 0) scale3d(0, 0, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)';
+---
+
+<div role="listitem" class="gallery-collection-item w-dyn-item">
+  <div class="project-card">
+    <div data-w-id={wId} class="project-card-image-block"><StrapiImage image={project.cardImage ?? project.image} fallbackAlt={project.name} sizes={sizes} class="projects-gallery-image" />
+      <a href={href} class="project-card-hover w-inline-block" aria-label={project.name}>
+        <div style={hoverInitial ? 'display:none;opacity:0' : undefined} class="gallery-card-blurr"></div>
+        <div class="gallery-card-arrow-wrapper">
+          <div style={hoverInitial ? arrowHidden : undefined} class="gallery-card-arrow-block">
+            <div aria-hidden="true" class="gallery-card-arrow-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="98" height="98" viewBox="0 0 98 98" fill="none">
+                <path d="M24.5 73.5L73.5 24.5" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+                <path d="M73.5 64.3125L73.5 24.5L33.6875 24.5" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+              </svg></div>
+          </div>
+        </div>
+      </a>
+    </div>
+    <a href={href} class="project-name-block w-inline-block">
+      <p class="heading-extra-small">{project.name}</p>
+    </a>
+  </div>
+</div>

@@ -1,0 +1,26 @@
+---
+import type { Service } from '../../../lib/content';
+
+export interface Props {
+  service: Service;
+}
+const { service } = Astro.props;
+---
+
+<section class="service-details-section page-top-gap">
+  <div class="w-layout-blockcontainer main-container w-container">
+    <div class="service-details-contents-wrapper">
+      <div class="section-heading-block">
+        <div class="display-title-block">
+          <div class="overflow-none">
+            <h1 class="display-title one">{service.name}</h1>
+          </div>
+        </div>
+        <div data-w-id="5456d757-54d4-d4e4-f918-d20d20da3226" style="opacity:0" class="service-details-summary-block">
+          <p class="service-details-summary heading-md">Your home should be a reflection of your personality, lifestyle, and dreams. At Retirio, we specialize in designing elegant, comfortable, and functional residential spaces that enhance everyday living.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div data-w-id="3a192e10-3b2e-86e2-c4b0-4932644f37f2" style="opacity:0" class="service-details-image-block"><img src="/images/service_details_image.webp" loading="lazy" sizes="(max-width: 1919px) 100vw, 1920px" srcset="/images/service_details_image-p-500.webp 500w, /images/service_details_image-p-800.webp 800w, /images/service_details_image-p-1080.webp 1080w, /images/service_details_image-p-1600.webp 1600w, /images/service_details_image.webp 1920w" alt="Service Details Image" class="service-details-image"></div>
+</section>

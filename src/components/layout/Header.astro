@@ -1,0 +1,83 @@
+---
+import config from '../../config/config.json';
+import menu from '../../config/menu.json';
+import { firstEntryUrl } from '../../lib/content';
+
+type MenuLink = { name: string; url?: string; collection?: string };
+
+const path = Astro.url.pathname.replace(/\/+$/, '') || '/';
+const isCurrent = (url: string) => url === path;
+const current = (url: string) => (isCurrent(url) ? { 'aria-current': 'page' } : {});
+const cls = (base: string, url: string) => (isCurrent(url) ? `${base} w--current` : base);
+
+// "Cms" links point at the first entry of each Strapi collection.
+const resolve = async (link: MenuLink) =>
+  link.url ?? (await firstEntryUrl(link.collection as 'services' | 'projects' | 'blog'));
+const groups = await Promise.all(
+  menu.dropdown.groups.map(async (group) => ({
+    ...group,
+    links: await Promise.all(group.links.map(async (link: MenuLink) => ({ name: link.name, url: await resolve(link) }))),
+  }))
+);
+---
+
+<div data-w-id="e7dff537-f559-2cb2-1fef-1b568c5d5570" class="nav-wrapper">
+  <div class="w-layout-blockcontainer container w-container">
+    <div data-animation="default" data-collapse="medium" data-duration="400" data-easing="ease" data-easing2="ease" role="banner" class="navbar w-nav">
+      <div class="nav-contents-wrapper">
+        <a href="/" {...current('/')} class={cls('brand-logo-block w-nav-brand', '/')}><img src={config.site.logo} loading="lazy" alt={config.site.title} class="brand-logo" /></a>
+        <nav role="navigation" class="nav-menu w-nav-menu">
+          {menu.main.map((link) => (
+            <>
+              <a href={link.url} {...current(link.url)} class={cls('nav-link w-nav-link', link.url)}>{link.name}</a>
+              {'\n'}
+            </>
+          ))}
+          <div data-delay="500" data-hover="false" data-w-id="2d378a27-653f-e169-193f-fc69ea6f84db" class="nav-link w-dropdown">
+            <div class="dropdown-toggle w-dropdown-toggle">
+              <div class="nav-link-text">{menu.dropdown.name}</div>
+              <div aria-hidden="true" class="dropdown-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="8" viewBox="0 0 14 8" fill="none">
+                  <path d="M0.941406 1.00008L6.23431 6.29297C6.56761 6.62631 6.73431 6.79297 6.94141 6.79297C7.14851 6.79297 7.31521 6.62631 7.64851 6.29297L12.9414 1.00008" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg></div>
+            </div>
+            <nav class="nav-dropdown-list is-pages w-dropdown-list">
+              <div class="dropdown-main">
+                <div class="dropdown-menu-wrapper">
+                  <div class="drop-down-menu-block">
+                    {groups.map((group) => (
+                      <div class="dropdown-link-single-block">
+                        <div class="dropdown-inner-header-block">
+                          <div class="nav-menu-title">{group.title}</div>
+                          <div class="nav-dropdown-liner"></div>
+                        </div>
+                        <div class="dropdown-links-block">
+                          {group.links.map((link) => (
+                            <>
+                              <a href={link.url} {...current(link.url)} class={cls('nav-dropdown-link w-dropdown-link', link.url)}>{link.name}</a>
+                              {'\n'}
+                            </>
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </nav>
+          </div>
+          <a href={menu.cta.url} {...current(menu.cta.url)} class={cls('primary-button is-menu w-inline-block', menu.cta.url)}>
+            <p class="button-text">{menu.cta.name}</p>
+          </a>
+        </nav>
+        <div class="nav-buttons-block">
+          <a href={menu.cta.url} {...current(menu.cta.url)} class={cls('primary-button is-nav w-inline-block', menu.cta.url)}>
+            <p class="button-text">{menu.cta.name}</p>
+          </a>
+          <div class="menu-button w-nav-button" aria-label="Menu">
+            <div class="menu-button-icon w-icon-nav-menu"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

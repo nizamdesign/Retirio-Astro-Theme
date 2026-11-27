@@ -1,0 +1,60 @@
+{
+  "site": {
+    "title": "Retirio",
+    "base_url": "https://retirio.example.com",
+    "lang": "en",
+    "logo": "/images/brand.svg",
+    "logo_footer": "/images/footer_brand_logo.svg",
+    "favicon": "/images/favicon.svg",
+    "webclip": "/images/webclip.svg"
+  },
+  "seo": {
+    "default_title": "Retirio - Interior Design Astro Theme",
+    "title_suffix": "",
+    "default_description": "Retirio is a sleek and modern Interior Design Astro Theme crafted for interior designers, architecture studios, home décor businesses, and furniture brands. Designed with a perfect balance of aesthetics and functionality, this template offers a seamless browsing experience and a fully responsive design. Whether you’re showcasing your portfolio, detailing services, or publishing design blogs, Retirio is built to make your work stand out.",
+    "og_image": "/images/open_graph.webp",
+    "twitter_card": "summary_large_image"
+  },
+  "contact": {
+    "email": "hello@retirio.com",
+    "form_action": ""
+  },
+  "footer": {
+    "title_line_one": "Unique, Sustainable,",
+    "title_line_two": "Handcraft Furniture",
+    "credits": [
+      {
+        "label": "Design by",
+        "name": "Glimix Studio",
+        "url": "https://glimix.studio"
+      },
+      {
+        "label": "Powered by",
+        "name": "Astro",
+        "url": "https://astro.build"
+      }
+    ]
+  },
+  "social": [
+    {
+      "name": "Linkedin",
+      "url": "https://linkedin.com",
+      "icon": "linkedin"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://instagram.com",
+      "icon": "instagram"
+    },
+    {
+      "name": "(x) twitter",
+      "url": "https://x.com",
+      "icon": "x"
+    },
+    {
+      "name": "Facebook",
+      "url": "https://facebook.com",
+      "icon": "facebook"
+    }
+  ]
+}

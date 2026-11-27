@@ -1,0 +1,45 @@
+{
+  "name": "retirio-strapi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Strapi CMS backend for the Retirio Astro theme",
+  "scripts": {
+    "build": "strapi build",
+    "console": "strapi console",
+    "deploy": "strapi deploy",
+    "dev": "strapi develop",
+    "develop": "strapi develop",
+    "start": "strapi start",
+    "strapi": "strapi",
+    "upgrade": "npx @strapi/upgrade latest",
+    "upgrade:dry": "npx @strapi/upgrade latest --dry",
+    "setup:tokens": "node scripts/setup-tokens.mjs",
+    "seed": "node scripts/seed.mjs",
+    "mcp:tools": "node scripts/mcp-client.mjs"
+  },
+  "dependencies": {
+    "@strapi/database": "5.64.0",
+    "@strapi/plugin-cloud": "5.64.0",
+    "@strapi/plugin-users-permissions": "5.64.0",
+    "@strapi/strapi": "5.64.0",
+    "better-sqlite3": "12.11.1",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "react-router-dom": "^6.30.3",
+    "styled-components": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5"
+  },
+  "engines": {
+    "node": ">=22.0.0 <=26.x.x",
+    "npm": ">=6.0.0"
+  },
+  "strapi": {
+    "uuid": "84668b36-33d7-4e05-95cf-e525b1e3038c",
+    "installId": "4719d4a5d3fcf9c2827ceed38a5fb516ac5b6aeba4e05deb94ba96a4c0ba8938"
+  }
+}

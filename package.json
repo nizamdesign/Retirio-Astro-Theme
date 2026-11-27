@@ -1,0 +1,20 @@
+{
+  "name": "retirio-astro-theme",
+  "type": "module",
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "cms:snapshot": "node scripts/export-cms-snapshot.mjs"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.6",
+    "astro": "^7.4.13"
+  },
+  "description": "Retirio – interior design Astro theme with Strapi CMS"
+}

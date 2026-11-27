@@ -1,0 +1,66 @@
+---
+import ProjectCard from '../../cards/ProjectCard.astro';
+import { getProjects } from '../../../lib/content';
+
+const projects = await getProjects();
+
+// Each gallery slot keeps the hover interaction id (data-w-id) it has in the original template.
+// The first row's first card has no hover interaction; every other card does.
+const firstRowIds = [undefined, 'e4ed1b6f-9109-1faf-01a4-87a2c50a50b2', '829a2d16-697b-b83d-bbc7-c642283d4b07', '933ec14d-621e-52a0-2120-401d4a0d102e', '6a6bf9ca-9e88-11cf-fb2d-6db329124a56'];
+const secondRowIds = ['19af246f-4a83-cba7-9f13-974aeb8a6e7b', '19af246f-4a83-cba7-9f13-974aeb8a6e8c', '19af246f-4a83-cba7-9f13-974aeb8a6e9d', '19af246f-4a83-cba7-9f13-974aeb8a6eae', '19af246f-4a83-cba7-9f13-974aeb8a6ebf'];
+const idFor = (ids: (string | undefined)[], i: number) => (i < ids.length ? ids[i] : ids[ids.length - 1]);
+---
+
+<section data-w-id="ef475851-1877-4ef0-b166-b14e72699435" class="projects-section">
+  <div class="w-layout-blockcontainer main-container w-container">
+    <div class="projects-contents-wrapper">
+      <div class="section-heading-block">
+        <div data-w-id="7e8a2f2c-972d-322a-dfca-1fa1b0806f9e" style="opacity:0" class="section-subtitle-block">
+          <div class="section-subtitle-dot"></div>
+          <p class="subtitle-tag">Our projects</p>
+        </div>
+        <div class="heading-bottom-contents-wrapper">
+          <div class="section-title-block is-achievement">
+            <h2 style="-webkit-transform:translate3d(0, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 100%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" class="section-title">Explore our finest <span class="highlighted-text">interior projects</span> that blend elegance, functionality, and creativity.</h2>
+            <div style="-webkit-transform:translate3d(0, 0%, 0) scale3d(3, 3, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, 0%, 0) scale3d(3, 3, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, 0%, 0) scale3d(3, 3, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, 0%, 0) scale3d(3, 3, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);display:block" class="text-animate-bg"></div>
+          </div>
+          <div class="heading-button-block">
+            <a data-w-id="653db618-c4b6-69c5-1c40-0c856e213816" style="opacity:0" href="/projects" class="heading-button top w-inline-block">
+              <div class="heading-button-contents-wrapper">
+                <p class="heading-button-text">See All</p>
+                <div class="button-icon-block"><img src="/images/ArrowDownRight.svg" loading="lazy" alt="" class="button-icon"><img src="/images/ArrowDownRight.svg" loading="lazy" alt="" class="button-icon absolute"></div>
+              </div>
+              <div class="heading-button-liner"></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="projects-gallery-contents-wrapper">
+    <div class="projects-gallery-images-wrapper">
+      <div data-w-id="031e4403-79d5-7660-d865-f6037690a495" style="opacity:0" class="gallery-image-projects-block">
+        {projects.map((project, i) => (
+          <div class="gallery-block">
+            <div class="gallery-collection-list-wrapper w-dyn-list">
+              <div role="list" class="gallery-collection-list w-dyn-items">
+                <ProjectCard project={project} wId={idFor(firstRowIds, i)} hoverInitial={!!idFor(firstRowIds, i)} />
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+      <div class="gallery-image-projects-block">
+        {projects.map((project, i) => (
+          <div class="gallery-block">
+            <div class="gallery-collection-list-wrapper w-dyn-list">
+              <div role="list" class="gallery-collection-list w-dyn-items">
+                <ProjectCard project={project} wId={idFor(secondRowIds, i)} hoverInitial />
+              </div>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

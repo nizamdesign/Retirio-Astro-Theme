@@ -1,0 +1,37 @@
+---
+import { mediaUrl } from '../../lib/strapi';
+import { serviceUrl, type Service } from '../../lib/content';
+
+export interface Props {
+  service: Service;
+}
+
+const { service } = Astro.props;
+const href = serviceUrl(service.slug);
+const bg = mediaUrl(service.image?.url);
+const t = (y: string, s = '1, 1') =>
+  `-webkit-transform:translate3d(0, ${y}, 0) scale3d(${s}, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-moz-transform:translate3d(0, ${y}, 0) scale3d(${s}, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);-ms-transform:translate3d(0, ${y}, 0) scale3d(${s}, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0);transform:translate3d(0, ${y}, 0) scale3d(${s}, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)`;
+---
+
+<div role="listitem" class="service-collection-list-item w-dyn-item">
+  <div data-w-id="7e7dc7f7-56f1-7176-fbbe-392431908983" style={`background-image:${bg ? `url("${bg}")` : 'none'};opacity:0`} class="service-card">
+    <div style={`opacity:0;${t('0', '0.95, 0.95')}`} class="service-card-contents-wrapper">
+      <a href={href} class="service-title-block w-inline-block">
+        <div style={`${t('30%')};opacity:0`} class="service-title">{service.name}</div>
+      </a>
+      <div style={`${t('100%')};opacity:0`} class="service-card-order-block">
+        <p class="service-card-order">{service.orderLabel}</p>
+      </div>
+      <div style={`${t('40%')};opacity:0`} class="service-card-bottom-block">
+        <div class="service-summary-block">
+          <p class="service-summary paragraph-default-low">{service.summary}</p>
+        </div>
+        <div class="service-button-block">
+          <a href={href} class="primary-button white w-inline-block" aria-label={`See more about ${service.name}`}>
+            <p class="button-text">See more</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,41 @@
+---
+import ServiceCard from '../../cards/ServiceCard.astro';
+import { getServices, type Service } from '../../../lib/content';
+
+const services = await getServices();
+// The "Our service" intro card sits in the second grid cell, as in the original layout.
+const cards: (Service | 'intro')[] = services.length ? [services[0], 'intro', ...services.slice(1)] : [];
+---
+
+<section id="service" class="service-section">
+  <div class="w-layout-blockcontainer main-container is-service w-container">
+    <div class="service-contents-wrapper">
+      <div class="service-collection-list-wrapper w-dyn-list">
+        {cards.length > 0 ? (
+          <div role="list" class="service-collection-list w-dyn-items">
+            {cards.map((card) =>
+              card === 'intro' ? (
+                <div role="listitem" class="service-collection-list-item w-dyn-item">
+                  <div data-w-id="87f0bc87-31c6-e46c-53eb-7e64b4b7f9aa" style="opacity:0" class="service-main-card">
+                    <div class="service-main-card-title-block">
+                      <div class="service-main-card-title heading-md">Our<br />service</div>
+                    </div>
+                    <div class="service-main-card-summary-block">
+                      <p class="service-main-card-summary">We bring expert craftsmanship and visionary design to every project. Our meticulous approach ensures a seamless blend of style, function, and comfort, creating spaces that inspire. From concept to completion, we redefine interiors with elegance and precision.</p>
+                    </div>
+                  </div>
+                </div>
+              ) : (
+                <ServiceCard service={card} />
+              )
+            )}
+          </div>
+        ) : (
+          <div class="w-dyn-empty">
+            <div>No items found.</div>
+          </div>
+        )}
+      </div>
+    </div>
+  </div>
+</section>

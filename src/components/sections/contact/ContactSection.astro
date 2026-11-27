@@ -1,0 +1,122 @@
+---
+import config from '../../../config/config.json';
+
+const socialUrl = (icon: string) => config.social.find((s) => s.icon === icon)?.url ?? '#';
+// Form endpoint (e.g. Formspree, Basin, your own API). Empty = submissions show the error message.
+const formAction = config.contact.form_action || '#';
+---
+
+<section class="contact-section page-top-gap">
+  <div class="w-layout-blockcontainer main-container w-container">
+    <div class="contact-contents-wrapper">
+      <div class="display-title-block">
+        <div>
+          <div class="overflow-none">
+            <h1 class="display-title one">Let’s Bring Your</h1>
+          </div>
+          <div class="overflow-none">
+            <h1 class="display-title two"><span class="highlighted-text">Dream Space</span> to Life</h1>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrapper">
+        <div class="contact-form-contents-block">
+          <div class="contact-form-header-block">
+            <div class="section-title-block">
+              <h2 class="section-title">Contact Us</h2>
+              <div class="text-animate-bg"></div>
+            </div>
+            <div data-w-id="1466b2f9-6607-c713-cefc-f86458dde58e" style="opacity:0" class="contact-social-media-wrapper">
+              <a href={socialUrl('facebook')} target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="contact-social-media-block w-inline-block">
+                <div aria-hidden="true" class="contact-social-medial-icon w-embed"><svg width="24" height="24" viewbox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M24 12C24 5.3726 18.6274 2.65179e-05 12 2.65179e-05C5.37258 2.65179e-05 0 5.3726 0 12C0 17.9896 4.38823 22.954 10.125 23.8542V15.4688H7.07813V12H10.125V9.35628C10.125 6.34878 11.9165 4.68753 14.6576 4.68753C15.9705 4.68753 17.3438 4.9219 17.3438 4.9219V7.87503H15.8306C14.3399 7.87503 13.875 8.80003 13.875 9.74902V12H17.2031L16.6711 15.4688H13.875V23.8542C19.6118 22.954 24 17.9896 24 12Z" fill="currentColor"></path>
+                  </svg></div>
+              </a>
+              <a href={socialUrl('x')} target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)" class="contact-social-media-block w-inline-block">
+                <div aria-hidden="true" class="contact-social-medial-icon w-embed"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="19" viewbox="0 0 20 19" fill="none">
+                    <path d="M15.743 0.611328H18.7952L12.1285 8.25133L20 18.6113H13.8153L8.99598 12.3313L3.45382 18.6113H0.401606L7.5502 10.4513L0 0.611328H6.34538L10.7229 6.37133L15.743 0.611328ZM14.6586 16.7713H16.3454L5.42169 2.33133H3.5743L14.6586 16.7713Z" fill="currentColor" fill-opacity="0.7"></path>
+                  </svg></div>
+              </a>
+              <a href={socialUrl('linkedin')} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="contact-social-media-block w-inline-block">
+                <div aria-hidden="true" class="contact-social-medial-icon w-embed"><svg width="20" height="20" viewbox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M11.0387 11.7417V19.2077H6.87109V6.11674H10.8342V8.52015H10.979C11.2688 7.71902 11.7631 7.09118 12.462 6.63663C13.1609 6.1764 13.9933 5.94629 14.9592 5.94629C15.8796 5.94629 16.6779 6.15368 17.354 6.56845C18.0359 6.97754 18.5643 7.5514 18.9393 8.29004C19.32 9.02299 19.5075 9.88095 19.5018 10.8639V19.2077H15.3342V11.6821C15.3398 10.9548 15.1552 10.3866 14.7802 9.97754C14.4109 9.56845 13.8967 9.3639 13.2376 9.3639C12.8001 9.3639 12.4137 9.46049 12.0785 9.65368C11.7489 9.84118 11.4933 10.1111 11.3114 10.4633C11.1353 10.8156 11.0444 11.2417 11.0387 11.7417Z" fill="currentColor" fill-opacity="0.7"></path>
+                    <path d="M0.0511364 19.2079V6.11701H4.21875V19.2079H0.0511364ZM2.1392 4.59144C1.55398 4.59144 1.05114 4.39826 0.630682 4.0119C0.210227 3.61985 0 3.14826 0 2.59712C0 2.05167 0.210227 1.58576 0.630682 1.1994C1.05114 0.807351 1.55398 0.611328 2.1392 0.611328C2.73011 0.611328 3.23295 0.807351 3.64773 1.1994C4.06818 1.58576 4.27841 2.05167 4.27841 2.59712C4.27841 3.14826 4.06818 3.61985 3.64773 4.0119C3.23295 4.39826 2.73011 4.59144 2.1392 4.59144Z" fill="currentColor" fill-opacity="0.7"></path>
+                  </svg></div>
+              </a>
+              <a href={socialUrl('instagram')} target="_blank" rel="noopener noreferrer" aria-label="Instagram" class="contact-social-media-block w-inline-block">
+                <div aria-hidden="true" class="contact-social-medial-icon w-embed"><svg width="22" height="23" viewbox="0 0 22 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M6.44432 0.68826C5.27391 0.74348 4.47464 0.930261 3.77592 1.20482C3.05277 1.48664 2.43984 1.86482 1.83 2.47687C1.22015 3.08891 0.844606 3.70227 0.564764 4.42651C0.293941 5.12678 0.110459 5.9267 0.0587584 7.09776C0.00705792 8.26883 -0.00438221 8.64525 0.00133785 11.6324C0.00705791 14.6196 0.020258 14.994 0.0770186 16.1675C0.132899 17.3377 0.319021 18.1367 0.593584 18.8357C0.875847 19.5588 1.25359 20.1715 1.86586 20.7816C2.47812 21.3917 3.09105 21.7663 3.81706 22.0466C4.51666 22.317 5.31681 22.5013 6.48766 22.5526C7.65852 22.6039 8.03538 22.6157 11.0217 22.61C14.008 22.6043 14.384 22.5911 15.5573 22.5354C16.7305 22.4798 17.5254 22.2923 18.2246 22.0191C18.9477 21.7362 19.5609 21.3591 20.1705 20.7466C20.7801 20.1341 21.1554 19.5203 21.4351 18.7956C21.7061 18.096 21.8902 17.2959 21.9411 16.1259C21.9923 14.9518 22.0044 14.5769 21.9987 11.5902C21.993 8.60345 21.9796 8.22901 21.9239 7.05596C21.8682 5.88292 21.6819 5.0863 21.4076 4.38691C21.1249 3.66377 20.7475 3.05151 20.1355 2.44101C19.5235 1.8305 18.9092 1.4554 18.1847 1.17644C17.4847 0.905621 16.685 0.72104 15.5141 0.67044C14.3433 0.61984 13.9664 0.606859 10.979 0.61258C7.9916 0.6183 7.6176 0.63106 6.44432 0.68826ZM6.5728 20.5737C5.50029 20.527 4.91795 20.3488 4.52986 20.1997C4.01594 20.0017 3.64986 19.7623 3.26309 19.3793C2.87633 18.9963 2.63872 18.6289 2.43808 18.1161C2.28738 17.728 2.10588 17.1463 2.05572 16.0738C2.00116 14.9146 1.98972 14.5666 1.98334 11.6298C1.97696 8.69299 1.98818 8.34539 2.039 7.18576C2.08476 6.11414 2.26406 5.53114 2.413 5.14328C2.611 4.62869 2.84949 4.26327 3.23339 3.87673C3.61729 3.49019 3.9836 3.25215 4.49686 3.05151C4.88451 2.90015 5.46619 2.72019 6.53826 2.66915C7.69834 2.61415 8.04594 2.60315 10.9823 2.59677C13.9187 2.59039 14.2672 2.60139 15.4277 2.65243C16.4993 2.69907 17.0825 2.87661 17.47 3.02643C17.9841 3.22443 18.35 3.46225 18.7365 3.84681C19.1231 4.23137 19.3613 4.59635 19.562 5.11072C19.7135 5.49726 19.8935 6.07872 19.9441 7.15144C19.9993 8.31151 20.0119 8.65933 20.0171 11.5955C20.0224 14.5316 20.0121 14.8803 19.9613 16.0395C19.9144 17.112 19.7366 17.6945 19.5873 18.0831C19.3893 18.5968 19.1506 18.9631 18.7664 19.3494C18.3823 19.7357 18.0164 19.9737 17.503 20.1744C17.1158 20.3255 16.5334 20.5059 15.4622 20.557C14.3021 20.6115 13.9545 20.623 11.0171 20.6293C8.0796 20.6357 7.73288 20.6238 6.5728 20.5737ZM15.5403 5.73222C15.5408 5.99331 15.6186 6.2484 15.764 6.46525C15.9095 6.68209 16.1159 6.85093 16.3573 6.95042C16.5987 7.04991 16.8642 7.07559 17.1202 7.02419C17.3762 6.9728 17.6111 6.84664 17.7954 6.66169C17.9797 6.47673 18.105 6.24128 18.1555 5.98511C18.2059 5.72894 18.1793 5.46356 18.0789 5.22254C17.9785 4.98151 17.8089 4.77567 17.5915 4.63104C17.3742 4.48641 17.1188 4.40949 16.8577 4.41001C16.5077 4.41071 16.1723 4.55039 15.9252 4.79834C15.6782 5.04629 15.5397 5.38221 15.5403 5.73222ZM5.35201 11.6223C5.35817 14.7419 7.89172 17.2651 11.0107 17.2592C14.1297 17.2532 16.6546 14.7199 16.6487 11.6003C16.6427 8.48069 14.1085 5.95684 10.9891 5.963C7.86972 5.96916 5.34607 8.50313 5.35201 11.6223ZM7.33335 11.6183C7.33192 10.8931 7.54557 10.1838 7.94728 9.57998C8.349 8.97619 8.92074 8.50508 9.59021 8.22623C10.2597 7.94738 10.9968 7.8733 11.7084 8.01338C12.4199 8.15345 13.074 8.50138 13.5878 9.01317C14.1016 9.52496 14.4521 10.1776 14.595 10.8886C14.7379 11.5996 14.6668 12.337 14.3906 13.0076C14.1144 13.6781 13.6455 14.2517 13.0433 14.6558C12.4411 15.0599 11.7326 15.2764 11.0074 15.2778C10.5258 15.2788 10.0488 15.185 9.60355 15.0016C9.15829 14.8182 8.75351 14.549 8.41233 14.2091C8.07115 13.8693 7.80026 13.4656 7.61513 13.0211C7.43 12.5765 7.33425 12.0999 7.33335 11.6183Z" fill="currentColor" fill-opacity="0.7"></path>
+                  </svg></div>
+              </a>
+            </div>
+          </div>
+          <div data-w-id="dcf893e5-e340-baab-68a1-d1073d1a5f32" style="opacity:0" class="contact-form-block">
+            <div class="contact-form w-form">
+              <form id="email-form" name="email-form" data-name="Email Form" method="post" action={formAction} class="form">
+                <div class="form-single-field-block"><input class="form-field w-input" maxlength="256" name="name" data-name="Name" placeholder="Enter your name" aria-label="Enter your name" type="text" id="name" autocomplete="name"></div>
+                <div class="form-single-field-block"><input class="form-field w-input" maxlength="256" name="email" data-name="Email" placeholder="Enter your email" aria-label="Enter your email" type="email" id="name2" autocomplete="email"></div>
+                <div class="form-single-field-block"><input class="form-field w-input" maxlength="256" name="phone" data-name="Phone" placeholder="Enter your phone number" aria-label="Enter your phone number" type="tel" id="name3" autocomplete="tel"></div>
+                <div class="form-single-field-block"><input class="form-field w-input" maxlength="256" name="message" data-name="Message" placeholder="Type your message here" aria-label="Type your message here" type="text" id="name4" autocomplete="off" required=""></div>
+                <div class="form-button-block"><input type="submit" data-wait="Please wait..." class="form-button w-button" value="Submit"></div>
+              </form>
+              <div class="success-message w-form-done">
+                <p class="message-text">Thank you! Your submission has been received!</p>
+              </div>
+              <div class="erro-message w-form-fail">
+                <p class="message-text">Oops! Something went wrong while submitting the form.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div data-w-id="06b0c490-751c-e9c5-0152-c99c89d83c7b" style="opacity:0" class="contact-image-block"><img src="/images/contact_image.webp" loading="lazy" sizes="(max-width: 767px) 100vw, (max-width: 991px) 727.984375px, 939.984375px" srcset="/images/contact_image-p-500.webp 500w, /images/contact_image-p-800.webp 800w, /images/contact_image-p-1080.webp 1080w, /images/contact_image-p-1600.webp 1600w, /images/contact_image.webp 1680w" alt="Contact Image" class="contact-image">
+          <div style="height:100%" class="image-animate"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  // Submits the contact form to `config.contact.form_action` and reproduces the theme's
+  // form states: "Please wait..." label, success block, error block.
+  const form = document.querySelector<HTMLFormElement>('#email-form');
+  if (form) {
+    const wrapper = form.closest('.w-form');
+    const done = wrapper?.querySelector<HTMLElement>('.w-form-done');
+    const fail = wrapper?.querySelector<HTMLElement>('.w-form-fail');
+    const button = form.querySelector<HTMLInputElement>('input[type="submit"]');
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const action = form.getAttribute('action');
+      const label = button?.value ?? '';
+      if (fail) fail.style.display = 'none';
+      if (button) {
+        button.disabled = true;
+        button.value = button.dataset.wait || label;
+      }
+      let ok = false;
+      if (action && action !== '#') {
+        try {
+          const res = await fetch(action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
+          ok = res.ok;
+        } catch {
+          ok = false;
+        }
+      } else {
+        console.warn('[contact] No form endpoint configured. Set contact.form_action in src/config/config.json.');
+      }
+      if (button) {
+        button.disabled = false;
+        button.value = label;
+      }
+      if (ok) {
+        form.style.display = 'none';
+        if (done) done.style.display = 'block';
+        form.reset();
+      } else if (fail) {
+        fail.style.display = 'block';
+      }
+    });
+  }
+</script>

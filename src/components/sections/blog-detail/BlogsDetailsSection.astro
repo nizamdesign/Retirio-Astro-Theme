@@ -1,0 +1,36 @@
+---
+import BlocksRenderer from '../../common/BlocksRenderer.astro';
+import { formatDate, type BlogPost } from '../../../lib/content';
+
+export interface Props {
+  post: BlogPost;
+}
+const { post } = Astro.props;
+---
+
+<section class="blogs-details-section page-top-gap">
+  <div class="w-layout-blockcontainer main-container w-container">
+    <div class="blogs-details-contents-wrapper">
+      <div class="blog-info-block">
+        <p data-w-id="316e2f4d-d5f0-b06c-72a7-cb0f1c05377f" style="opacity:0" class="blog-info-label-text"><time datetime={post.date?.toISOString().slice(0, 10)}>{formatDate(post.date)}</time></p>
+        <p data-w-id="a49ed205-f1b7-7a1a-7e98-78a5ad5db92b" style="opacity:0" class="blog-info-label-text">{post.readTime}</p>
+      </div>
+      <div data-w-id="41e66342-2e93-89b3-5d2f-ebce9e5860e0" style="opacity:0" class="blog-details-block">
+        <div class="blog-details-title-block">
+          <div class="blog-title heading-md">{post.title}</div>
+        </div>
+        <div class="blog-details-summary-block">
+          <div class="blog-details-summary heading-md">{post.summary}</div>
+        </div>
+        <div class="blog-details-info-block">
+          <div class="blog-details w-richtext"><BlocksRenderer blocks={post.content} /></div>
+        </div>
+        <div class="blog-details-button-block">
+          <a href="/blog" class="primary-button w-inline-block">
+            <p class="button-text">Back</p>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,485 @@
+{
+  "services": [
+    {
+      "name": "Residential Desig",
+      "slug": "residential-design",
+      "summary": "Transform your home with bespoke interiors that reflect your style and enhance comfort.",
+      "orderLabel": "01/",
+      "order": 1,
+      "image": "service_image_one.webp"
+    },
+    {
+      "name": "Commercial Spaces",
+      "slug": "commercial-spaces",
+      "summary": "Elevate offices, retail, and hospitality spaces with functional and aesthetic designs.",
+      "orderLabel": "02/",
+      "order": 3,
+      "image": "service_image_three.webp"
+    },
+    {
+      "name": "Space Planning",
+      "slug": "space-planning",
+      "summary": "Optimize layouts for maximum efficiency, flow, and visual harmony",
+      "orderLabel": "03/",
+      "order": 4,
+      "image": "service_image_three.webp"
+    },
+    {
+      "name": "Custom Styling",
+      "slug": "custom-styling",
+      "summary": "Curate furniture, decor, and finishes for a cohesive and refined look.",
+      "orderLabel": "04/",
+      "order": 5,
+      "image": "service_image_four.webp"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Modern Minimalist Apartment",
+      "slug": "modern-minimalist-apartment",
+      "location": "New York, USA",
+      "yearCompleted": "2025",
+      "projectType": "Residential",
+      "order": 1,
+      "image": "project_image_one.webp",
+      "cardImage": "project_gallery_image_one.webp",
+      "gallery": [
+        "project_details_image_one.webp",
+        "project_details_image_two.webp",
+        "project_details_image_three.webp",
+        "project_details_image_four.webp"
+      ]
+    },
+    {
+      "name": "Sunset Reading Nook",
+      "slug": "sunset-reading-nook",
+      "location": "Brooklyn, USA",
+      "yearCompleted": "2021",
+      "projectType": "Commercial",
+      "order": 2,
+      "image": "project_gallery_image_two.webp",
+      "cardImage": "project_image_two.webp",
+      "gallery": [
+        "project_details_image_one.webp",
+        "project_details_image_two.webp",
+        "project_details_image_three.webp",
+        "project_details_image_four.webp"
+      ]
+    },
+    {
+      "name": "Candlelit Bohemian Lounge",
+      "slug": "candlelit-bohemian-lounge",
+      "location": "Paris, France",
+      "yearCompleted": "2021",
+      "projectType": "Hospitality",
+      "order": 3,
+      "image": "project_image_three.webp",
+      "cardImage": "project_image_three.webp",
+      "gallery": [
+        "project_details_image_one.webp",
+        "project_details_image_two.webp",
+        "project_details_image_three.webp",
+        "project_details_image_four.webp"
+      ]
+    },
+    {
+      "name": "Rustic Hearth Retreat",
+      "slug": "rustic-hearth-retreat",
+      "location": "London, UK",
+      "yearCompleted": "2020",
+      "projectType": "Hospitality",
+      "order": 4,
+      "image": "project_image_four.webp",
+      "cardImage": "project_image_four.webp",
+      "gallery": [
+        "project_details_image_one.webp",
+        "project_details_image_two.webp",
+        "project_details_image_three.webp",
+        "project_details_image_four.webp"
+      ]
+    },
+    {
+      "name": "Retro Luxe Lounge",
+      "slug": "retro-luxe-lounge",
+      "location": "New York, USA",
+      "yearCompleted": "2024",
+      "projectType": "Commercial",
+      "order": 5,
+      "image": "project_image_five.png",
+      "cardImage": "project_image_five.webp",
+      "gallery": [
+        "project_details_image_one.webp",
+        "project_details_image_two.webp",
+        "project_details_image_three.webp",
+        "project_details_image_four.webp"
+      ]
+    }
+  ],
+  "blogs": [
+    {
+      "title": "Choosing the Perfect Color Palette for Your Home",
+      "slug": "choosing-the-perfect-color-palette-for-your-home",
+      "summary": "Learn expert tips on selecting the right colors to enhance your space and mood.",
+      "readTime": "3 Min Read",
+      "date": "2025-06-21",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before selecting colors, it’s essential to understand their psychological impact. Warm colors like red, orange, and yellow create energy and warmth, making them great for social spaces like living rooms and dining areas. Cool colors such as blue, green, and gray evoke a sense of calm and relaxation, making them ideal for bedrooms and bathrooms. Neutral shades like white, beige, and taupe provide a timeless and versatile foundation that works well in any room."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Look for color inspiration in nature, artwork, or even your favorite fashion pieces. If you love the ocean, consider a palette of soft blues and sandy neutrals. If you’re drawn to earthy tones, opt for deep greens, warm browns, and terracotta shades. Your personal preferences and lifestyle should guide your choices, ensuring that your home reflects your personality."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before painting an entire room, test a few samples on your walls. Observe how they look in natural and artificial light and how they complement your furniture and décor. Many paint brands offer sample pots, which allow you to experiment before making a final decision."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Choosing the perfect color palette requires a mix of creativity and practical thinking"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "By considering color psychology, lighting, and balance, you can create a cohesive and beautiful home that reflects your style. Whether you prefer soft neutrals, bold statement hues, or nature-inspired shades, the right colors will bring warmth and personality to your space."
+            }
+          ]
+        }
+      ],
+      "_created": "2025-06-02T09:48:07"
+    },
+    {
+      "title": "Small Space, Big Impact: Smart Interior Design Hacks",
+      "slug": "small-space-big-impact-smart-interior-design-hacks",
+      "summary": "Maximize small spaces with clever design tricks and space-saving solutions.",
+      "readTime": "3 Min Read",
+      "date": "2025-06-21",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before selecting colors, it’s essential to understand their psychological impact. Warm colors like red, orange, and yellow create energy and warmth, making them great for social spaces like living rooms and dining areas. Cool colors such as blue, green, and gray evoke a sense of calm and relaxation, making them ideal for bedrooms and bathrooms. Neutral shades like white, beige, and taupe provide a timeless and versatile foundation that works well in any room."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Look for color inspiration in nature, artwork, or even your favorite fashion pieces. If you love the ocean, consider a palette of soft blues and sandy neutrals. If you’re drawn to earthy tones, opt for deep greens, warm browns, and terracotta shades. Your personal preferences and lifestyle should guide your choices, ensuring that your home reflects your personality."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before painting an entire room, test a few samples on your walls. Observe how they look in natural and artificial light and how they complement your furniture and décor. Many paint brands offer sample pots, which allow you to experiment before making a final decision."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Choosing the perfect color palette requires a mix of creativity and practical thinking"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "By considering color psychology, lighting, and balance, you can create a cohesive and beautiful home that reflects your style. Whether you prefer soft neutrals, bold statement hues, or nature-inspired shades, the right colors will bring warmth and personality to your space."
+            }
+          ]
+        }
+      ],
+      "_created": "2025-06-02T09:47:55"
+    },
+    {
+      "title": "The Power of Lighting: How to Transform Your Interiors",
+      "slug": "the-power-of-lighting-how-to-transform-your-interiors",
+      "summary": "Explore how different lighting styles can change the ambiance of any room.",
+      "readTime": "3 Min Read",
+      "date": "2025-06-21",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before selecting colors, it’s essential to understand their psychological impact. Warm colors like red, orange, and yellow create energy and warmth, making them great for social spaces like living rooms and dining areas. Cool colors such as blue, green, and gray evoke a sense of calm and relaxation, making them ideal for bedrooms and bathrooms. Neutral shades like white, beige, and taupe provide a timeless and versatile foundation that works well in any room."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Look for color inspiration in nature, artwork, or even your favorite fashion pieces. If you love the ocean, consider a palette of soft blues and sandy neutrals. If you’re drawn to earthy tones, opt for deep greens, warm browns, and terracotta shades. Your personal preferences and lifestyle should guide your choices, ensuring that your home reflects your personality."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before painting an entire room, test a few samples on your walls. Observe how they look in natural and artificial light and how they complement your furniture and décor. Many paint brands offer sample pots, which allow you to experiment before making a final decision."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Choosing the perfect color palette requires a mix of creativity and practical thinking"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "By considering color psychology, lighting, and balance, you can create a cohesive and beautiful home that reflects your style. Whether you prefer soft neutrals, bold statement hues, or nature-inspired shades, the right colors will bring warmth and personality to your space."
+            }
+          ]
+        }
+      ],
+      "_created": "2025-06-02T09:47:43"
+    },
+    {
+      "title": "Luxury vs. Minimalism: Which Interior Style Suits You?",
+      "slug": "luxury-vs-minimalism-which-interior-style-suits-you",
+      "summary": "Dive into the debate between opulent luxury and sleek minimalism in modern interiors.",
+      "readTime": "3 Min Read",
+      "date": "2025-06-21",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before selecting colors, it’s essential to understand their psychological impact. Warm colors like red, orange, and yellow create energy and warmth, making them great for social spaces like living rooms and dining areas. Cool colors such as blue, green, and gray evoke a sense of calm and relaxation, making them ideal for bedrooms and bathrooms. Neutral shades like white, beige, and taupe provide a timeless and versatile foundation that works well in any room."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Look for color inspiration in nature, artwork, or even your favorite fashion pieces. If you love the ocean, consider a palette of soft blues and sandy neutrals. If you’re drawn to earthy tones, opt for deep greens, warm browns, and terracotta shades. Your personal preferences and lifestyle should guide your choices, ensuring that your home reflects your personality."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before painting an entire room, test a few samples on your walls. Observe how they look in natural and artificial light and how they complement your furniture and décor. Many paint brands offer sample pots, which allow you to experiment before making a final decision."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Choosing the perfect color palette requires a mix of creativity and practical thinking"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "By considering color psychology, lighting, and balance, you can create a cohesive and beautiful home that reflects your style. Whether you prefer soft neutrals, bold statement hues, or nature-inspired shades, the right colors will bring warmth and personality to your space."
+            }
+          ]
+        }
+      ],
+      "_created": "2025-06-02T09:47:19"
+    },
+    {
+      "title": "Sustainable Interior Design: Eco-Friendly Materials & Practices",
+      "slug": "sustainable-interior-design-eco-friendly-materials-practices",
+      "summary": "Learn how to create beautiful, sustainable spaces with environmentally friendly choices.",
+      "readTime": "3 Min Read",
+      "date": "2025-06-21",
+      "content": [
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before selecting colors, it’s essential to understand their psychological impact. Warm colors like red, orange, and yellow create energy and warmth, making them great for social spaces like living rooms and dining areas. Cool colors such as blue, green, and gray evoke a sense of calm and relaxation, making them ideal for bedrooms and bathrooms. Neutral shades like white, beige, and taupe provide a timeless and versatile foundation that works well in any room."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Look for color inspiration in nature, artwork, or even your favorite fashion pieces. If you love the ocean, consider a palette of soft blues and sandy neutrals. If you’re drawn to earthy tones, opt for deep greens, warm browns, and terracotta shades. Your personal preferences and lifestyle should guide your choices, ensuring that your home reflects your personality."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Before painting an entire room, test a few samples on your walls. Observe how they look in natural and artificial light and how they complement your furniture and décor. Many paint brands offer sample pots, which allow you to experiment before making a final decision."
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "Choosing the perfect color palette requires a mix of creativity and practical thinking"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "children": [
+            {
+              "type": "text",
+              "text": "By considering color psychology, lighting, and balance, you can create a cohesive and beautiful home that reflects your style. Whether you prefer soft neutrals, bold statement hues, or nature-inspired shades, the right colors will bring warmth and personality to your space."
+            }
+          ]
+        }
+      ],
+      "_created": "2025-06-02T09:46:54"
+    }
+  ]
+}

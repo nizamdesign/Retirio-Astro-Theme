@@ -1,0 +1,23 @@
+---
+import type { HTMLAttributes } from 'astro/types';
+import { mediaSrcset, mediaUrl, type StrapiImage as StrapiImageData } from '../../lib/strapi';
+
+export interface Props extends Omit<HTMLAttributes<'img'>, 'src' | 'srcset'> {
+  image: StrapiImageData | null | undefined;
+  fallbackAlt?: string;
+}
+
+const { image, fallbackAlt = '', sizes, loading = 'lazy', ...attrs } = Astro.props;
+const srcset = mediaSrcset(image);
+---
+
+{image && (
+  <img
+    src={mediaUrl(image.url)}
+    loading={loading}
+    alt={image.alternativeText || fallbackAlt}
+    sizes={srcset ? sizes : undefined}
+    srcset={srcset}
+    {...attrs}
+  />
+)}

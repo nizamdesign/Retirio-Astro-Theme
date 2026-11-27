@@ -1,0 +1,73 @@
+---
+import StrapiImage from '../../common/StrapiImage.astro';
+import type { Project } from '../../../lib/content';
+
+export interface Props {
+  project: Project;
+}
+const { project } = Astro.props;
+const sizes = '(max-width: 767px) 100vw, (max-width: 991px) 728px, 940px';
+// Gallery slots keep their original layout classes and reveal interactions.
+const slots = [
+  { cls: 'one', wId: '2bd4b1e0-8139-16e5-bb5d-0680de19194c' },
+  { cls: 'two', wId: '57838a8e-8fd9-05ac-eeb8-e72647cb412c' },
+  { cls: 'three', wId: '36654682-e474-c3c3-b028-03ffea9ce79d' },
+  { cls: 'four', wId: 'b548dba9-0c42-7dcd-5a81-3806f48761cb' },
+];
+const gallery = (project.gallery ?? []).slice(0, slots.length);
+---
+
+<section class="project-details-section page-top-gap">
+  <div class="w-layout-blockcontainer main-container w-container">
+    <div class="project-details-contents-wrapper">
+      <div class="project-hero-contents-wrapper">
+        <div class="section-heading-block">
+          <div class="display-title-block">
+            <div class="overflow-none">
+              <h1 class="display-title one">{project.name}</h1>
+            </div>
+          </div>
+          <div data-w-id="95ed18f6-2464-21fc-6927-f442058f47b3" style="opacity:0" class="section-summary-block is-project-details">
+            <p class="section-summary paragraph-medium">A serene and sophisticated living space designed with clean lines, neutral tones, and a perfect balance of textures.</p>
+          </div>
+        </div>
+        <div data-w-id="228cc3c1-3db3-b88d-4630-8990a31a0a7f" style="opacity:0" class="project-image-block"><StrapiImage image={project.image} fallbackAlt={project.name} sizes={sizes} class="project-image" /></div>
+      </div>
+      <div class="project-info-wrapper">
+        <div class="project-info-contents-wrapper">
+          <div class="project-info-block one">
+            <div class="project-info-icon-block"><img src="/images/location.svg" loading="lazy" alt="" class="project-info-icon"></div>
+            <div class="project-info-text-block">
+              <p class="project-info-text">Location: </p>
+              <p class="project-info-text">{project.location}</p>
+            </div>
+          </div>
+          <div class="project-info-block two">
+            <div class="project-info-icon-block"><img src="/images/calendar.svg" loading="lazy" alt="" class="project-info-icon"></div>
+            <div class="project-info-text-block">
+              <p class="project-info-text">Year Completed: </p>
+              <p class="project-info-text">{project.yearCompleted}</p>
+            </div>
+          </div>
+          <div class="project-info-block three">
+            <div class="project-info-icon-block"><img src="/images/building.svg" loading="lazy" alt="" class="project-info-icon"></div>
+            <div class="project-info-text-block">
+              <p class="project-info-text">Project Type: </p>
+              <p class="project-info-text">{project.projectType}</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="project-summary-wrapper">
+        <div data-w-id="fa0a496b-ef4d-c36b-529b-3577ef9e6684" style="opacity:0" class="project-summary-block">
+          <p class="project-summary heading-md">This modern minimalist apartment was designed to create a calm and clutter-free environment. The use of neutral tones, natural light, and high-quality materials enhances the sense of space, making the home feel warm and inviting.</p>
+        </div>
+      </div>
+      <div class="projects-details-gallery-wrapper">
+        {gallery.map((image, i) => (
+          <div data-w-id={slots[i].wId} style="opacity:0" class={`project-details-gallery-image-block ${slots[i].cls}`}><StrapiImage image={image} fallbackAlt={`${project.name} gallery image ${i + 1}`} sizes={sizes} class="project-details-gallery-image" /></div>
+        ))}
+      </div>
+    </div>
+  </div>
+</section>

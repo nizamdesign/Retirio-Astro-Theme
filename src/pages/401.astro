@@ -1,0 +1,14 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PasswordContent from '../components/sections/utility/PasswordContent.astro';
+---
+
+<!-- Design page for a password-protected area. Static hosting has no password check:
+     protect routes at the host level (e.g. Netlify/Vercel password protection). -->
+<BaseLayout wfPage="684adedd213002ee6bfc9a15" title="Protected page" noindex bare>
+  <PasswordContent />
+</BaseLayout>
+
+<script>
+  document.querySelector('.utility-page-form')?.addEventListener('submit', (event) => event.preventDefault());
+</script>

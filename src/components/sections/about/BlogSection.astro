@@ -1,0 +1,48 @@
+---
+import BlogCard from '../../cards/BlogCard.astro';
+import { getBlogPosts } from '../../../lib/content';
+
+const posts = (await getBlogPosts()).slice(0, 3);
+---
+
+<section class="blog-section">
+  <div class="w-layout-blockcontainer main-container w-container">
+    <div class="blog-contents-wrapper">
+      <div class="section-heading-block">
+        <div data-w-id="acdaa26a-bf14-24a6-acd7-ff4bd4febf3c" class="section-subtitle-block">
+          <div class="section-subtitle-dot"></div>
+          <p class="subtitle-tag">Our blogs</p>
+        </div>
+        <div class="heading-bottom-contents-wrapper">
+          <div class="section-title-block">
+            <h2 class="section-title">Check out our featured <span class="highlighted-text">Article</span></h2>
+            <div class="text-animate-bg"></div>
+          </div>
+          <div class="heading-button-block">
+            <a data-w-id="acdaa26a-bf14-24a6-acd7-ff4bd4febf47" href="/blog" class="heading-button top w-inline-block">
+              <div class="heading-button-contents-wrapper">
+                <p class="heading-button-text">See all</p>
+                <div class="button-icon-block"><img src="/images/ArrowDownRight.svg" loading="lazy" alt="" class="button-icon absolute"><img src="/images/ArrowDownRight.svg" loading="lazy" alt="" class="button-icon"></div>
+              </div>
+              <div class="heading-button-liner"></div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div data-w-id="acdaa26a-bf14-24a6-acd7-ff4bd4febf4b" class="blog-cards-wrapper">
+    <div class="blog-liner"></div>
+    <div class="blog-collection-list-wrapper w-dyn-list">
+      {posts.length > 0 ? (
+        <div role="list" class="blog-collection-list w-dyn-items">
+          {posts.map((post) => <BlogCard post={post} variant="featured" />)}
+        </div>
+      ) : (
+        <div class="w-dyn-empty">
+          <div>No items found.</div>
+        </div>
+      )}
+    </div>
+  </div>
+</section>

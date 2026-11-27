@@ -1,0 +1,36 @@
+---
+import { blogUrl, type BlogPost } from '../../lib/content';
+
+export interface Props {
+  post: BlogPost;
+  /** `list` = blog page (bottom liner), `featured` = about page "featured articles". */
+  variant?: 'list' | 'featured';
+}
+
+const { post, variant = 'list' } = Astro.props;
+const featured = variant === 'featured';
+---
+
+<div role="listitem" class="blog-item w-dyn-item">
+  <a href={blogUrl(post.slug)} class={featured ? 'blog-card w-inline-block' : 'blog-card bottom-liner w-inline-block'}>
+    <div class="blog-card-contents-wrapper">
+      <div class="blog-texts-wraper">
+        <div class="blog-summary-block">
+          <p class="blog-summary paragraph-default-low">{post.summary}</p>
+        </div>
+        <div class="blog-title-block">
+          <div class={featured ? 'blog-title heading-small' : 'heading-small'}>{post.title}</div>
+        </div>
+      </div>
+      <div class="blog-link-wraper">
+        <div class="blog-link-block">
+          <p class="blog-link-text">Read more</p>
+          <div class="blog-link-liner"></div>
+        </div>
+        <div class="blog-link-arrow-block">
+          <div class="blog-link-icon-block"><img src="/images/ArrowDownRight.svg" loading="lazy" alt="" class="blog-link-arrow-icon" /><img src="/images/ArrowDownRight.svg" loading="lazy" alt="" class="blog-link-arrow-icon absolute" /></div>
+        </div>
+      </div>
+    </div>
+  </a>
+</div>

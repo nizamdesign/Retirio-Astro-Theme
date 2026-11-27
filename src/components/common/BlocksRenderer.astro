@@ -1,0 +1,67 @@
+---
+/**
+ * Renders Strapi "Blocks" rich text to HTML without extra dependencies.
+ * Supports paragraphs, headings, lists, quotes, code, images and inline marks/links.
+ */
+import { mediaUrl } from '../../lib/strapi';
+
+type Node = { type: string; [key: string]: any };
+export interface Props {
+  blocks: Node[] | null | undefined;
+}
+
+const escape = (s: string) =>
+  s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const safeUrl = (url: string) => (/^(https?:|mailto:|tel:|\/|#)/i.test(url) ? url : '#');
+
+function inline(nodes: Node[] = []): string {
+  return nodes
+    .map((n) => {
+      if (n.type === 'link') {
+        return `<a href="${escape(safeUrl(n.url ?? ''))}">${inline(n.children)}</a>`;
+      }
+      let html = escape(n.text ?? '').replace(/\n/g, '<br>');
+      if (n.code) html = `<code>${html}</code>`;
+      if (n.bold) html = `<strong>${html}</strong>`;
+      if (n.italic) html = `<em>${html}</em>`;
+      if (n.underline) html = `<u>${html}</u>`;
+      if (n.strikethrough) html = `<s>${html}</s>`;
+      return html;
+    })
+    .join('');
+}
+
+function block(n: Node): string {
+  switch (n.type) {
+    case 'paragraph': {
+      const content = inline(n.children);
+      // Empty paragraphs are spacer lines; the zero-width joiner keeps their line height.
+      return `<p>${content || '&zwj;'}</p>`;
+    }
+    case 'heading': {
+      const level = Math.min(Math.max(Number(n.level) || 2, 1), 6);
+      return `<h${level}>${inline(n.children)}</h${level}>`;
+    }
+    case 'list': {
+      const tag = n.format === 'ordered' ? 'ol' : 'ul';
+      return `<${tag}>${(n.children ?? []).map((li: Node) => (li.type === 'list' ? block(li) : `<li>${inline(li.children)}</li>`)).join('')}</${tag}>`;
+    }
+    case 'quote':
+      return `<blockquote>${inline(n.children)}</blockquote>`;
+    case 'code':
+      return `<pre><code>${inline(n.children)}</code></pre>`;
+    case 'image': {
+      const img = n.image ?? {};
+      const src = mediaUrl(img.url);
+      return src ? `<figure><img src="${escape(src)}" alt="${escape(img.alternativeText ?? '')}" loading="lazy"></figure>` : '';
+    }
+    default:
+      return '';
+  }
+}
+
+const { blocks = [] } = Astro.props;
+const html = (blocks ?? []).map(block).join('');
+---
+
+<Fragment set:html={html} />

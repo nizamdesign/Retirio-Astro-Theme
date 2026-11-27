@@ -1,0 +1,58 @@
+{
+  "main": [
+    { "name": "Home", "url": "/" },
+    { "name": "About", "url": "/about-us" },
+    { "name": "Project", "url": "/projects" },
+    { "name": "blog", "url": "/blog" }
+  ],
+  "dropdown": {
+    "name": "Pages",
+    "groups": [
+      {
+        "title": "Pages",
+        "links": [
+          { "name": "Home", "url": "/" },
+          { "name": "About us", "url": "/about-us" },
+          { "name": "Projects", "url": "/projects" },
+          { "name": "Blog", "url": "/blog" },
+          { "name": "Contact Us", "url": "/contact" }
+        ]
+      },
+      {
+        "title": "Cms",
+        "links": [
+          { "name": "Service Details", "collection": "services" },
+          { "name": "Projects Details", "collection": "projects" },
+          { "name": "Blogs Details", "collection": "blog" }
+        ]
+      },
+      {
+        "title": "Utility",
+        "links": [
+          { "name": "Style Guide", "url": "/utility/style-guide" },
+          { "name": "Licenses", "url": "/utility/licenses" },
+          { "name": "Changelog", "url": "/utility/changelog" },
+          { "name": "401", "url": "/401" },
+          { "name": "404", "url": "/404" }
+        ]
+      }
+    ]
+  },
+  "cta": { "name": "contact", "url": "/contact" },
+  "footer": [
+    [
+      { "name": "Home", "url": "/" },
+      { "name": "About", "url": "/about-us" }
+    ],
+    [
+      { "name": "Service", "url": "/#service" },
+      { "name": "Blog", "url": "/blog" },
+      { "name": "Contact", "url": "/contact" }
+    ]
+  ],
+  "footer_bottom": [
+    { "name": "Style guide", "url": "/utility/style-guide" },
+    { "name": "Licenses", "url": "/utility/licenses" },
+    { "name": "Changelog", "url": "/utility/changelog" }
+  ]
+}

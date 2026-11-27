@@ -1,0 +1,21 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ServiceDetailsSection from '../../components/sections/service-detail/ServiceDetailsSection.astro';
+import ServiceV2Section from '../../components/sections/service-detail/ServiceV2Section.astro';
+import ProcessSection from '../../components/sections/service-detail/ProcessSection.astro';
+import { getServices, type Service } from '../../lib/content';
+import { mediaUrl } from '../../lib/strapi';
+
+export async function getStaticPaths() {
+  const services = await getServices();
+  return services.map((service) => ({ params: { slug: service.slug }, props: { service } }));
+}
+
+const { service } = Astro.props as { service: Service };
+---
+
+<BaseLayout wfPage="68332421df5f1f8dd456493d" title={service.name} description={service.summary ?? undefined} image={mediaUrl(service.image?.url)}>
+  <ServiceDetailsSection service={service} />
+  <ServiceV2Section />
+  <ProcessSection />
+</BaseLayout>
